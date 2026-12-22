@@ -1,0 +1,1005 @@
+order_id,order_date,customer_id,customer_age,city,product_category,product_name,quantity,unit_price,discount_pct,payment_method,delivery_days,returned,customer_rating
+ORD-10092,2026-04-19,CUST-0387,50,Chicago,Fitness,Yoga Mat,1,21.89,30,Apple Pay,4,false,5
+ORD-10678,2026-02-08,CUST-0099,38,Seattle,Clothing,Running Shoes,4,98.29,10,Apple Pay,2,FALSE,4.2
+ORD-10352,2026-03-05,CUST-0511,34,Seattle,Books,Machine Learning Basics,1,77.35,20,Cash on Delivery,7,FALSE,5
+ORD-10193,2026-06-07,CUST-0356,41,Boston,Books,Data Science Guide,1,37.16,0,PayPal,,FALSE,4.0
+ORD-10112,2026-03-04,CUST-0211,44,Austin,Fitness,Resistance Bands,1,$29.32,0,PayPal,3,N,2.8
+ORD-10613,2026-02-10,CUST-0584,31,Phoenix,home,Coffee Maker,2,187.21,0,PayPal,5,N,5
+ORD-10336,2026-05-07,CUST-0312,52,New York,Electronics,Smart Watch,1,265.19,25,Cash on Delivery,3,N,3.7
+ORD-10162,2026-01-11,CUST-0351,,Chicago,Electronics,Smart Watch,3,226.26,10,Debit Card,2,FALSE,5
+ORD-10190,2026-04-15,CUST-0260,29,Miami,Fitness,Dumbbell Set,1,72.22,10,PayPal,4,false,4.5
+ORD-10903,2026-01-20,CUST-0314,57,Boston,Fitness,Water Bottle,2,$25.38,0,Debit Card,8,FALSE,3.9
+ORD-10361,2026-04-17,CUST-0506,28,Chicago,Home,Air Purifier,1,277.99,10,Apple Pay,1,N,4.7
+ORD-10621,2026-01-29,CUST-0418,57,Miami,Electronics,Laptop Stand,5,59.82,5,Credit Card,3,FALSE,3.8
+ORD-10616,2026-04-06,CUST-0179,32,Denver,Fitness,Water Bottle,1,23.27,0,Credit Card,4,false,4.5
+ORD-10049,2026-03-27,CUST-0677,44,Miami,Clothing,Running Shoes,1,74.11,10,Credit Card,7,No,4.3
+ORD-10584,2026-05-01,CUST-0326,48,New York, Electronics ,Wireless Headphones,1,97.94,0,Credit Card,3,N,5
+ORD-10559,2026-02-08,CUST-0061,29, Boston ,Fitness,Resistance Bands,1,43.43,5,Apple Pay,4,No,4.3
+ORD-10125,2026-02-25,CUST-0318,22,NEW YORK,Electronics,Bluetooth Speaker,1,47.47,15,Apple Pay,2,No,4.1
+ORD-10859,2026-06-30,CUST-0306,41,Denver,Clothing,Winter Jacket,3,89.92,10,Credit Card,5,false,4.3
+ORD-10582,2026-02-22,CUST-0132,40,Boston,Books,Machine Learning Basics,4,69.24,20,Debit Card,1,false,5
+ORD-10481,2026-04-05,CUST-0579,18,Miami,Fitness,Resistance Bands,1,42.56,20,Cash on Delivery,7,N,4.0
+ORD-10179,2026-02-01,CUST-0563,37,Seattle,Clothing,Winter Jacket,1,176.36,5,Apple Pay,3,No,4.0
+ORD-10156,2026-01-14,CUST-0281,36,Phoenix,Fitness,Water Bottle,3,16.07,30,Debit Card,3,false,5
+ORD-10378,2026-03-28,CUST-0544,32,Boston,Books,Productivity Journal,1,32.69,30,PayPal,4,No,5
+ORD-10496,2026-01-09,CUST-0098,53,Denver, Fitness ,Resistance Bands,1,14.33,15,Cash on Delivery,5,N,4.8
+ORD-10695,2026-06-22,CUST-0097,46,Miami,Clothing,Running Shoes,2,63.50,10,Cash on Delivery,7,No,4.3
+ORD-10284,2026-01-04,CUST-0428,35,Seattle,Fitness,Resistance Bands,1,19.85,15,Apple Pay,3,No,4.5
+ORD-10042,2026-04-02,CUST-0477,31,New York,Books,Machine Learning Basics,1,40.30,5,PayPal,4,No,4.2
+ORD-10635,2026-02-16,CUST-0466,28,Denver,books,Machine Learning Basics,3,78.15,0,Cash on Delivery,2,false,4.9
+ORD-10475,2026-01-30,CUST-0033,60,Boston,Fitness,Water Bottle,1,34.58,0,Cash on Delivery,3,FALSE,3.8
+ORD-10863,2026-01-29,CUST-0335,,Chicago,Home,Air Purifier,2,$93.18,0,Debit Card,3,No,4.4
+ORD-10201,2026-05-28,CUST-0074,19,New York,Home,Air Purifier,1,225.32,0,Credit Card,5,false,3.3
+ORD-10353,2026-04-06,CUST-0261,43,Seattle,Home,Storage Box,1,29.88,25,Cash on Delivery,2,FALSE,4.4
+ORD-10889,2026-05-10,CUST-0315,,Boston, Fitness ,Dumbbell Set,1,52.10,10,Debit Card,4,false,4.0
+ORD-10500,05/12/2026,CUST-0642,41,Austin,Home,Coffee Maker,1,184.75,10,Cash on Delivery,6,N,3.6
+ORD-10920,06/09/2026,CUST-0523,37,Denver,Electronics,Wireless Headphones,3,229.26,5,PayPal,6,No,2.4
+ORD-10917,2026-01-18,CUST-0671,26,Miami,Fitness,Water Bottle,1,15.38,10,Debit Card,4,FALSE,5.0
+ORD-10906,2026-01-10,CUST-0491,32,New York,Home,Coffee Maker,1,77.07,10,Cash on Delivery,5,FALSE,4.8
+ORD-10879,2026-05-07,CUST-0501,31,Miami,Fitness,Water Bottle,1,32.85,5,PayPal,3,FALSE,4.0
+ORD-10085,2026-03-16,CUST-0054,44,Denver,Clothing,Winter Jacket,1,241.40,0,Credit Card,7,N,3.3
+ORD-10942,2026-01-25,CUST-0457,39,Boston,Books,Python Handbook,5,73.52,0,Credit Card,4,N,3.7
+ORD-10358,2026-04-08,CUST-0072,48,Phoenix,Fitness,Water Bottle,1,22.55,5,Apple Pay,3,N,4.9
+ORD-10746,2026-03-13,CUST-0647,36,Chicago,Home,Coffee Maker,1,160.84,0,Credit Card,4,N,4.8
+ORD-10789,2026-05-22,CUST-0225,55,,Clothing,Running Shoes,1,94.24,5,PayPal,5,false,3.4
+ORD-10247,2026-04-10,CUST-0379,27,Boston,Home,Storage Box,1,28.54,0,Cash on Delivery,5,No,3.5
+ORD-10433,2026-06-07,CUST-0423,18,Denver,Electronics,Wireless Headphones,3,96.62,10,Apple Pay,3,false,3.4
+ORD-10957,03/12/2026,CUST-0199,32,Phoenix,Books,Data Science Guide,1,69.18,0,Debit Card,,false,4.0
+ORD-10627,2026-06-24,CUST-0035,42,Chicago,Electronics,Bluetooth Speaker,1,108.07,10,PayPal,6,false,2.2
+ORD-10123,2026-01-23,CUST-0402,41,New York, Fitness ,Resistance Bands,3,14.90,0,PayPal,4,N,3.3
+ORD-10817,2026-05-17,CUST-0289,24,Denver,Clothing,Running Shoes,2,172.90,10,Apple Pay,4,N,3.7
+ORD-10970,2026-01-31,CUST-0486,18,Boston,Fitness,Resistance Bands,2,12.05,10,Debit Card,5,No,4.1
+ORD-10424,2026-06-09,CUST-0511,44, New York ,Home,Storage Box,3,27.94,20,Credit Card,5,No,3.6
+ORD-10531,2026-05-18,CUST-0150,37,Boston,Books,Machine Learning Basics,1,76.27,10,PayPal,4,No,4.0
+ORD-10761,2026-01-03,CUST-0629,39,Denver,Electronics,Laptop Stand,1,46.63,5,Credit Card,6,N,5
+ORD-10800,2026-03-01,CUST-0439,56,Seattle,FITNESS,Yoga Mat,2,68.58,0,Credit Card,,N,3.8
+ORD-10943,2026-01-09,CUST-0408,32,New York,Clothing,Running Shoes,1,82.79,0,PayPal,5,No,3.5
+ORD-10693,2026-01-22,CUST-0685,49,Denver,Clothing,Cotton T-Shirt,1,16.39,5,Credit Card,7,Yes,
+ORD-10533,2026-02-05,CUST-0029,45,Denver,Electronics,Wireless Headphones,1,128.03,0,Debit Card,3,N,4.6
+ORD-10913,2026-06-20,CUST-0660,26,Denver,Electronics,Bluetooth Speaker,1,89.82,0,Credit Card,4,TRUE,4.2
+ORD-10225,2026-01-16,CUST-0437,37,Boston,Electronics,Bluetooth Speaker,2,162.01,20,PayPal,4,N,3.9
+ORD-10752,2026-01-18,CUST-0588,45,Chicago,Clothing,Running Shoes,2,65.07,10,Credit Card,6,FALSE,4.3
+ORD-10396,2026-03-22,CUST-0510,47,New York,Clothing,Backpack,2,94.66,0,Cash on Delivery,1,false,5
+ORD-10046,2026-05-23,CUST-0651,44,Denver, Clothing ,Backpack,1,109.32,0,Apple Pay,4,No,3.0
+ORD-10874,2026-04-10,CUST-0443,29,Chicago,Electronics,Bluetooth Speaker,2,95.46,10,Apple Pay,3,FALSE,3.2
+ORD-10367,2026-06-23,CUST-0022,56,New York,Fitness,Water Bottle,3,32.83,0,Cash on Delivery,6,N,5
+ORD-10546,2026-06-12,CUST-0667,43,NYC,Electronics,Bluetooth Speaker,1,49.58,0,PayPal,5,N,4.3
+ORD-10734,2026-05-24,CUST-0451,35,New York,Home,Storage Box,2,29.90,0,Credit Card,5,N,4.6
+ORD-10102,2026-06-17,CUST-0236,48,Chicago,Fitness,Yoga Mat,5,57.64,0,Debit Card,5,No,3.3
+ORD-10069,2026-05-20,CUST-0260,41,Phoenix,Electronics,Bluetooth Speaker,1,128.99,15,Credit Card,2,false,2.3
+ORD-10157,2026-05-28,CUST-0642,,Boston,Books,Data Science Guide,2,$64.37,15,Debit Card,6,No,4.4
+ORD-10775,2026-03-15,CUST-0569,41,Phoenix,Clothing,Backpack,2,92.79,10,Cash on Delivery,7,N,3.6
+ORD-10665,2026-03-03,CUST-0019,31,Phoenix,Clothing,Running Shoes,1,151.44,10,Cash on Delivery,4,FALSE,4.5
+ORD-10373,2026-02-19,CUST-0268,31, Chicago ,Home,Air Purifier,2,289.99,15,Cash on Delivery,4,N,3.3
+ORD-10178,2026-06-05,CUST-0012,27,Seattle,Electronics,Bluetooth Speaker,1,146.14,5,Cash on Delivery,6,FALSE,3.4
+ORD-10429,2026-04-18,CUST-0011,28,Austin,Electronics,Laptop Stand,1,67.86,0,Cash on Delivery,5,false,3.7
+ORD-10896,2026-05-18,CUST-0208,46,Boston,Clothing,Cotton T-Shirt,2,30.42,15,PayPal,1,No,4.2
+ORD-10820,2026-02-02,CUST-0458,30,Denver,Electronics,Bluetooth Speaker,1,87.06,0,Debit Card,3,FALSE,4.9
+ORD-10569,2026-06-20,CUST-0191,,Austin,Electronics,Smart Watch,5,136.12,0,Cash on Delivery,,false,3.5
+ORD-10563,2026-03-12,CUST-0622,57,Phoenix,Fitness,Dumbbell Set,3,145.04,0,Cash on Delivery,4,false,3.5
+ORD-10733,2026-06-10,CUST-0492,38,Phoenix,Clothing,Running Shoes,1,70.11,0,Apple Pay,5,FALSE,4.0
+ORD-10474,2026-05-15,CUST-0037,49,Phoenix,Electronics,Smart Watch,3,215.09,5,Debit Card,4,N,3.6
+ORD-10063,2026-02-16,CUST-0449,33,Chicago,Electronics,Bluetooth Speaker,4,86.84,15,Credit Card,7,Y,5
+ORD-10705,2026-05-26,CUST-0159,43,Denver, Books ,Machine Learning Basics,1,87.57,0,Apple Pay,5,false,4.4
+ORD-10018,2026-05-14,CUST-0413,150,New York,Books,Python Handbook,3,55.92,10,PayPal,3,FALSE,3.8
+ORD-10999,2026-06-15,CUST-0380,25,Austin,Electronics,Wireless Headphones,2,124.22,0,Cash on Delivery,3,false,4.0
+ORD-10094,2026-03-03,CUST-0243,35, Chicago ,Fitness,Yoga Mat,1,24.15,0,PayPal,2,FALSE,4.1
+ORD-10084,2026-06-06,CUST-0405,26,Denver,Fitness,Dumbbell Set,1,192.60,0,PayPal,2,false,5
+ORD-10233,05/20/2026,CUST-0034,23,Chicago,home,Coffee Maker,2,162.36,5,Cash on Delivery,5,N,5
+ORD-10788,2026-01-20,CUST-0376,55,Boston,Home,Air Purifier,1,230.32,15,PayPal,5,FALSE,3.8
+ORD-10927,2026-03-29,CUST-0631,28,Chicago,Electronics,Laptop Stand,1,58.93,10,Apple Pay,8,No,4.0
+ORD-10484,05/28/2026,CUST-0136,41,Boston,HOME,Air Purifier,1,274.10,0,Cash on Delivery,3,No,3.7
+ORD-10346,2026-04-27,CUST-0653,62,Chicago,Electronics,Wireless Headphones,1,214.18,20,Cash on Delivery,1,N,3.3
+ORD-10488,2026-05-22,CUST-0303,,Seattle,Electronics,Smart Watch,2,332.81,0,Credit Card,3,false,5
+ORD-10259,2026-04-11,CUST-0057,,Seattle,Electronics,Bluetooth Speaker,1,111.15,25,Credit Card,2,false,4.2
+ORD-10946,2026-04-18,CUST-0244,39,Chicago,home,Desk Lamp,2,98.53,10,Cash on Delivery,2,FALSE,4.4
+ORD-10469,2026-02-10,CUST-0210,35,NYC,Books,Python Handbook,4,32.74,10,Cash on Delivery,7,N,2.4
+ORD-10513,2026-05-02,CUST-0450,33,Chicago,Home,Air Purifier,1,212.23,120,Cash on Delivery,2,Yes,4.1
+ORD-10012,2026-03-08,CUST-0358,30,Miami,Home,Storage Box,1,38.50,0,Credit Card,,N,3.7
+ORD-10421,2026-06-27,CUST-0317,34,New York,Clothing,Running Shoes,1,96.58,10,Debit Card,5,No,3.6
+ORD-10239,2026-05-27,CUST-0095,36,New York,Fitness,Resistance Bands,1,16.56,0,Apple Pay,5,N,3.3
+ORD-10650,02/26/2026,CUST-0225,33,Austin,Home,Coffee Maker,1,110.49,25,Apple Pay,4,No,3.3
+ORD-10449,2026-03-10,CUST-0181,32,Boston,Clothing,Winter Jacket,1,191.52,5,Cash on Delivery,4,false,5
+ORD-10436,2026-03-24,CUST-0305,37,New York,Clothing,Winter Jacket,1,94.86,5,Debit Card,6,N,
+ORD-10086,2026-01-26,CUST-0180,53,Phoenix,Home,Coffee Maker,2,82.37,25,Apple Pay,7,No,4.4
+ORD-10101,2026-05-18,CUST-0232,43,Austin,Fitness,Dumbbell Set,4,51.57,15,PayPal,3,N,2.9
+ORD-10626,2026-06-28,CUST-0045,43,Boston, Electronics ,Wireless Headphones,1,108.57,5,PayPal,2,false,5
+ORD-10973,2026-01-17,CUST-0478,63,Seattle,clothing,Winter Jacket,1,218.32,5,Cash on Delivery,6,No,3.9
+ORD-10487,2026-02-06,CUST-0238,46,Miami,Home,Air Purifier,1,287.46,20,PayPal,4,No,3.2
+ORD-10014,2026-05-10,CUST-0559,43,Chicago,Fitness,Dumbbell Set,1,184.80,15,Credit Card,4,N,3.5
+ORD-10993,2026-02-11,CUST-0448,18,Chicago,Fitness,Water Bottle,2,31.94,0,Cash on Delivery,,FALSE,4.1
+ORD-10282,2026-01-18,CUST-0168,57,New York,Books,Productivity Journal,1,21.60,5,Credit Card,,FALSE,3.7
+ORD-10407,2026-05-04,CUST-0576,41,Chicago,Clothing,Running Shoes,1,170.76,5,Apple Pay,7,false,3.9
+ORD-10773,2026-02-12,CUST-0318,29,Boston,Electronics,Wireless Headphones,1,168.89,0,Debit Card,4,N,3.2
+ORD-10368,2026-03-21,CUST-0326,49,Seattle,Books,Python Handbook,1,50.42,0,Credit Card,4,FALSE,4.6
+ORD-10146,2026-02-24,CUST-0013,55,Austin,Electronics,Smart Watch,2,163.07,5,Cash on Delivery,4,false,1.7
+ORD-10151,2026-06-26,CUST-0230,40,Seattle,clothing,Cotton T-Shirt,1,15.93,0,PayPal,,No,2.8
+ORD-10534,2026-05-30,CUST-0180,37,Austin,Fitness,Resistance Bands,1,22.75,5,Apple Pay,4,false,3.2
+ORD-10910,2026-06-06,CUST-0143,38,New York,Home,Desk Lamp,1,62.71,10,Apple Pay,2,N,
+ORD-10549,2026-02-05,CUST-0167,43,Chicago,Books,Python Handbook,3,76.22,0,Debit Card,5,No,3.9
+ORD-10354,2026-03-17,CUST-0302,30,Phoenix,Electronics,Wireless Headphones,1,138.77,10,Cash on Delivery,2,No,3.6
+ORD-10111,2026-03-30,CUST-0024,37,Miami,Fitness,Resistance Bands,5,26.90,0,PayPal,5,No,3.8
+ORD-10413,2026-02-11,CUST-0672,42,,Electronics,Laptop Stand,1,55.65,0,PayPal,3,FALSE,4.0
+ORD-10810,2026-02-11,CUST-0068,58,Seattle,Electronics,Laptop Stand,1,36.37,0,Apple Pay,4,No,5
+ORD-10557,2026-05-21,CUST-0517,36,Austin,Home,Coffee Maker,1,75.41,15,Debit Card,4,No,3.4
+ORD-10053,2026-04-16,CUST-0575,29,Seattle,Fitness,Yoga Mat,1,58.59,10,Cash on Delivery,6,false,3.0
+ORD-10255,2026-06-06,CUST-0013,22,Seattle,Fitness,Water Bottle,3,35.18,0,Apple Pay,4,No,4.4
+ORD-10542,2026-02-23,CUST-0048,44,SEATTLE,Electronics,Smart Watch,2,198.10,15,Apple Pay,1,true,2.7
+ORD-10071,2026-05-20,CUST-0373,45,Phoenix,Home,Air Purifier,1,110.55,0,Cash on Delivery,4,false,4.8
+ORD-10437,2026-04-07,CUST-0401,34,Phoenix,Fitness,Resistance Bands,2,33.07,0,Credit Card,7,N,3.4
+ORD-10503,2026-03-14,CUST-0339,38,Seattle,Clothing,Cotton T-Shirt,2,44.52,10,Cash on Delivery,3,false,5
+ORD-10636,05/11/2026,CUST-0562,37,Phoenix,Fitness,Dumbbell Set,1,78.88,0,Cash on Delivery,5,No,5.0
+ORD-10903,2026-01-20,CUST-0314,57,Boston,Fitness,Water Bottle,2,$25.38,0,Debit Card,8,FALSE,3.9
+ORD-10576,2026-06-24,CUST-0299,18,Austin,Clothing,Running Shoes,3,130.97,10,Credit Card,4,FALSE,3.6
+ORD-10428,2026-02-07,CUST-0281,58,Miami,Fitness,Water Bottle,2,20.65,0,Apple Pay,1,No,3.0
+ORD-10095,2026-04-16,CUST-0247,26,Miami,Clothing,Winter Jacket,1,89.36,25,Debit Card,7,false,2.7
+ORD-10673,2026-05-29,CUST-0237,18,Boston,Home,Coffee Maker,1,101.34,15,Debit Card,6,No,4.4
+ORD-10880,2026-01-18,CUST-0115,51,Denver,Fitness,Water Bottle,1,36.74,5,Apple Pay,7,FALSE,3.1
+ORD-10834,2026-06-20,CUST-0416,33,Denver,Electronics,Smart Watch,1,297.14,10,Credit Card,4,false,4.0
+ORD-10280,2026-04-17,CUST-0205,42,Miami,Electronics,Laptop Stand,1,62.58,0,Debit Card,2,N,2.7
+ORD-10199,2026-04-18,CUST-0181,31,New York,Home,Air Purifier,2,167.19,15,Apple Pay,4,No,4.5
+ORD-10806,2026-02-13,CUST-0080,47,,Clothing,Running Shoes,1,130.23,5,PayPal,2,N,5
+ORD-10997,2026-06-13,CUST-0003,21,Denver,Fitness,Resistance Bands,3,12.80,10,PayPal,3,false,5
+ORD-10423,2026-05-09,CUST-0459,37,Phoenix,Home,Desk Lamp,2,35.26,10,Debit Card,2,FALSE,4.9
+ORD-10119,2026-04-14,CUST-0331,59,NYC,Electronics,Wireless Headphones,1,126.30,25,PayPal,1,FALSE,5
+ORD-10237,01/18/2026,CUST-0643,36,Chicago,Fitness,Dumbbell Set,1,125.00,0,Apple Pay,7,N,3.8
+ORD-10962,2026-05-11,CUST-0173,28,Austin,Clothing,Running Shoes,1,61.37,0,Debit Card,4,false,3.3
+ORD-10989,2026-06-01,CUST-0231,28,Denver, Fitness ,Yoga Mat,1,47.54,0,PayPal,6,N,4.0
+ORD-10807,2026-01-07,CUST-0535,42,Chicago,Home,Coffee Maker,2,80.43,20,Cash on Delivery,7,No,4.7
+ORD-10435,2026-03-03,CUST-0643,18,Boston,Clothing,Backpack,1,71.79,10,PayPal,4,false,4.2
+ORD-10020,2026-01-24,CUST-0250,41,Seattle,Electronics,Bluetooth Speaker,2,144.16,10,Debit Card,3,false,4.2
+ORD-10579,2026-03-24,CUST-0049,34,Chicago,Electronics,Wireless Headphones,1,182.64,0,PayPal,7,No,3.7
+ORD-10456,2026-01-04,CUST-0089,39,Miami,Electronics,Bluetooth Speaker,1,69.43,15,PayPal,3,N,
+ORD-10709,2026-01-01,CUST-0385,60,Boston,Home,Air Purifier,1,267.96,5,Cash on Delivery,1,Yes,4.4
+ORD-10417,2026-01-22,CUST-0302,39,Chicago,Clothing,Backpack,1,74.65,10,Apple Pay,3,N,2.9
+ORD-10692,2026-02-06,CUST-0107,31,Denver,Electronics,Wireless Headphones,2,184.24,0,PayPal,1,N,3.3
+ORD-10288,02/16/2026,CUST-0395,50,Miami,Electronics,Wireless Headphones,2,245.82,5,PayPal,4,No,3.0
+ORD-10564,2026-01-11,CUST-0588,36,Seattle,Clothing,Backpack,1,90.49,15,Cash on Delivery,4,false,3.7
+ORD-10755,2026-01-04,CUST-0098,44,Chicago,clothing,Backpack,1,112.32,0,Cash on Delivery,7,FALSE,2.8
+ORD-10844,2026-01-01,CUST-0050,20,Denver,Fitness,Water Bottle,1,23.62,15,Debit Card,4,FALSE,2.6
+ORD-10083,2026-02-18,CUST-0560,60,Chicago,Electronics,Wireless Headphones,1,132.33,0,PayPal,4,FALSE,3.3
+ORD-10642,2026-01-24,CUST-0095,53,Denver,Electronics,Smart Watch,2,171.86,10,Cash on Delivery,5,N,3.9
+ORD-10464,2026-06-17,CUST-0133,33,Denver,Home,Air Purifier,1,226.75,10,PayPal,3,FALSE,4.4
+ORD-10629,2026-05-24,CUST-0490,37,Denver,Fitness,Yoga Mat,1,30.35,0,Apple Pay,4,false,
+ORD-10769,2026-03-09,CUST-0249,25,Chicago,Home,Coffee Maker,1,198.43,25,PayPal,3,N,5
+ORD-10760,2026-05-29,CUST-0524,42,Boston,Home,Coffee Maker,2,195.82,10,PayPal,5,false,3.9
+ORD-10176,2026-01-25,CUST-0158,46,Seattle,Home,Desk Lamp,1,95.72,5,Credit Card,3,Yes,4.4
+ORD-10740,2026-01-18,CUST-0204,,New York,Home,Coffee Maker,1,$207.21,25,Apple Pay,6,FALSE,2.3
+ORD-10836,2026-02-21,CUST-0577,66,miami,Clothing,Cotton T-Shirt,1,18.12,15,Apple Pay,6,FALSE,4.6
+ORD-10661,2026-04-22,CUST-0323,52,Denver,Fitness,Resistance Bands,2,35.59,0,Cash on Delivery,7,N,3.6
+ORD-10212,2026-03-12,CUST-0329,36,Denver,Home,Coffee Maker,3,160.78,20,Credit Card,4,N,3.2
+ORD-10846,02/06/2026,CUST-0060,56,New York,Electronics,Bluetooth Speaker,1,78.28,10,Debit Card,5,FALSE,4.7
+ORD-10081,2026-05-23,CUST-0608,46,Phoenix,Home,Storage Box,3,39.93,0,PayPal,2,TRUE,3.3
+ORD-10110,2026-02-12,CUST-0696,50,Boston,Fitness,Dumbbell Set,2,55.64,30,Cash on Delivery,6,false,2.9
+ORD-10320,2026-05-28,CUST-0617,41,Miami,Fitness,Water Bottle,1,13.71,20,Apple Pay,5,FALSE,3.1
+ORD-10979,2026-02-09,CUST-0316,20,,Fitness,Yoga Mat,4,45.97,0,Credit Card,6,N,5
+ORD-10287,2026-03-13,CUST-0376,34,Chicago, Electronics ,Smart Watch,-2,222.92,0,Cash on Delivery,1,false,4.3
+ORD-10652,2026-04-22,CUST-0101,26,Denver,Electronics,Wireless Headphones,1,134.79,5,Cash on Delivery,1,N,4.1
+ORD-10121,03/06/2026,CUST-0433,39,New York,Electronics,Bluetooth Speaker,1,132.03,10,Debit Card,7,No,
+ORD-10317,2026-06-22,CUST-0015,30,Phoenix,Books,Machine Learning Basics,1,62.46,0,Debit Card,5,N,4.3
+ORD-10044,2026-06-05,CUST-0317,60,Seattle,Fitness,Yoga Mat,2,68.80,20,Apple Pay,3,No,4.3
+ORD-10392,2026-01-20,CUST-0430,46,Boston,Books,Productivity Journal,1,-49.99,10,Debit Card,3,N,2.4
+ORD-10532,2026-02-13,CUST-0265,40,Miami,Books,Python Handbook,1,61.83,0,Cash on Delivery,3,false,3.5
+ORD-10149,2026-03-10,CUST-0178,24,Miami,Books,Machine Learning Basics,2,66.48,0,Debit Card,1,No,4.9
+ORD-10382,2026-06-14,CUST-0587,21,Boston,Clothing,Running Shoes,1,168.22,10,PayPal,3,No,3.4
+ORD-10235,2026-02-01,CUST-0133,54,New York,Electronics,Smart Watch,2,203.09,5,Cash on Delivery,1,FALSE,4.1
+ORD-10116,2026-05-21,CUST-0461,38,Chicago,Books,Productivity Journal,1,26.03,0,PayPal,4,No,5.0
+ORD-10783,2026-06-23,CUST-0447,32,Miami,Home,Storage Box,2,13.29,0,Apple Pay,4,No,3.9
+ORD-10122,2026-04-09,CUST-0422,50,Austin,Home,Air Purifier,1,258.25,0,Cash on Delivery,2,N,4.0
+ORD-10463,2026-01-08,CUST-0538,31,Miami,Books,Data Science Guide,1,42.21,5,Apple Pay,4,FALSE,3.9
+ORD-10345,2026-06-10,CUST-0633,31,chicago,Home,Desk Lamp,1,33.36,30,Apple Pay,6,No,3.5
+ORD-10925,2026-01-27,CUST-0668,40,Chicago,Clothing,Winter Jacket,1,172.63,10,Cash on Delivery,1,false,3.1
+ORD-10283,2026-06-12,CUST-0099,39,New York,Electronics,Laptop Stand,3,47.78,0,Cash on Delivery,1,FALSE,3.9
+ORD-10378,2026-03-28,CUST-0544,32,Boston,Books,Productivity Journal,1,32.69,30,PayPal,4,No,5
+ORD-10492,2026-01-25,CUST-0501,45,Seattle,Fitness,Dumbbell Set,1,193.44,20,Cash on Delivery,3,false,3.4
+ORD-10061,2026-05-15,CUST-0084,21,Miami,Books,Productivity Journal,1,17.33,0,Cash on Delivery,4,FALSE,4.8
+ORD-10040,2026-05-07,CUST-0639,52,New York,Clothing,Winter Jacket,4,100.46,25,Apple Pay,4,FALSE,5
+ORD-10756,2026-03-02,CUST-0560,37, Phoenix ,Clothing,Running Shoes,1,143.22,10,Apple Pay,5,No,1.6
+ORD-10006,2026-02-10,CUST-0614,38,New York,Electronics,Laptop Stand,1,86.04,20,PayPal,3,No,3.6
+ORD-10611,2026-02-28,CUST-0505,47,Seattle,Electronics,Bluetooth Speaker,1,129.27,5,Credit Card,7,FALSE,4.3
+ORD-10720,2026-01-10,CUST-0643,31,Boston,Home,Coffee Maker,2,134.04,0,Apple Pay,1,No,4.9
+ORD-10959,2026-05-16,CUST-0234,38,Chicago,Home,Desk Lamp,1,$60.44,0,Apple Pay,3,FALSE,4.6
+ORD-10833,2026-03-10,CUST-0019,43,Boston,Home,Coffee Maker,1,$155.26,20,PayPal,3,Y,4.1
+ORD-10839,2026-01-13,CUST-0627,45,Seattle,Electronics,Smart Watch,2,289.26,10,Apple Pay,5,FALSE,4.6
+ORD-10718,2026-01-19,CUST-0163,50,Phoenix,Home,Air Purifier,1,250.72,0,Debit Card,6,No,4.5
+ORD-10088,2026-06-15,CUST-0332,30,Austin,Home,Coffee Maker,1,90.65,10,Debit Card,4,false,2.9
+ORD-10458,2026-03-19,CUST-0473,58,Boston,Home,Air Purifier,1,151.44,20,Credit Card,3,false,4.6
+ORD-10363,2026-03-25,CUST-0694,26,Denver,Books,Data Science Guide,2,62.85,5,PayPal,,No,4.4
+ORD-10038,2026-05-08,CUST-0349,40,Phoenix,Fitness,Resistance Bands,3,20.22,10,Cash on Delivery,5,false,3.1
+ORD-10342,2026-02-02,CUST-0331,31,Chicago,Electronics,Wireless Headphones,1,175.88,0,Apple Pay,5,No,4.0
+ORD-10309,2026-04-30,CUST-0324,55,Denver,Home,Storage Box,1,23.74,5,Apple Pay,5,Y,3.7
+ORD-10644,2026-03-11,CUST-0166,41,Austin,Home,Air Purifier,1,93.35,5,Cash on Delivery,4,Y,3.6
+ORD-10977,2026-05-19,CUST-0200,55,boston,Electronics,Laptop Stand,1,84.97,10,PayPal,3,false,
+ORD-10884,2026-04-07,CUST-0168,29,Chicago,Fitness,Dumbbell Set,2,113.50,30,Credit Card,5,FALSE,3.2
+ORD-10307,2026-02-22,CUST-0218,45,Denver,Home,Coffee Maker,1,228.19,0,Apple Pay,3,false,3.4
+ORD-10767,2026-06-27,CUST-0389,22,Boston,Fitness,Water Bottle,1,15.06,5,Apple Pay,2,No,4.8
+ORD-10493,2026-01-08,CUST-0420,38,Boston,Home,Air Purifier,1,195.57,20,Debit Card,4,false,3.8
+ORD-10654,2026-03-02,CUST-0053,49,New York,Electronics,Laptop Stand,1,64.08,0,Credit Card,5,N,3.6
+ORD-10640,06/30/2026,CUST-0661,43,Miami,Electronics,Smart Watch,1,354.97,10,Credit Card,6,N,3.4
+ORD-10208,2026-06-28,CUST-0254,46,New York, Clothing ,Backpack,2,66.04,15,Credit Card,4,false,5
+ORD-10316,2026-01-30,CUST-0190,42,Denver,Fitness,Yoga Mat,2,46.24,15,Credit Card,5,N,4.7
+ORD-10096,04/29/2026,CUST-0075,45,Seattle,Home,Air Purifier,3,207.10,25,Debit Card,5,No,4.3
+ORD-10550,2026-06-04,CUST-0370,46,,Electronics,Laptop Stand,1,88.70,5,PayPal,3,FALSE,4.9
+ORD-10175,2026-01-30,CUST-0304,34,New York,Fitness,Yoga Mat,2,45.19,20,Debit Card,2,No,3.5
+ORD-10254,2026-01-14,CUST-0100,45,Seattle,BOOKS,Machine Learning Basics,2,75.06,0,Cash on Delivery,3,No,3.6
+ORD-10169,2026-01-27,CUST-0567,56,Denver,Books,Data Science Guide,1,71.03,20,Debit Card,2,FALSE,4.2
+ORD-10902,2026-01-03,CUST-0554,,Chicago,CLOTHING,Running Shoes,1,116.10,0,Apple Pay,8,Y,3.0
+ORD-10974,2026-05-09,CUST-0670,47,New York,ELECTRONICS,Laptop Stand,3,25.36,10,Cash on Delivery,10,N,3.5
+ORD-10524,2026-03-12,CUST-0572,41,Miami,Books,Data Science Guide,1,70.94,30,Credit Card,8,false,3.7
+ORD-10355,2026-03-12,CUST-0355,34,Denver,Home,Desk Lamp,3,31.38,0,Apple Pay,5,FALSE,4.1
+ORD-10728,05/03/2026,CUST-0461,31,Boston,Fitness,Resistance Bands,1,22.63,0,Cash on Delivery,7,false,2.6
+ORD-10511,2026-02-03,CUST-0647,43,Seattle,Clothing,Winter Jacket,1,143.48,0,Debit Card,4,false,5.0
+ORD-10467,2026-05-16,CUST-0213,48,Miami,Books,Productivity Journal,2,18.04,10,Cash on Delivery,2,N,3.4
+ORD-10730,2026-02-04,CUST-0006,55,Seattle,Clothing,Running Shoes,3,59.75,0,PayPal,2,N,3.8
+ORD-10688,2026-05-10,CUST-0481,23,Phoenix,Home,Desk Lamp,2,80.44,0,Credit Card,4,false,4.4
+ORD-10114,2026-03-22,CUST-0144,38,Austin,Electronics,Smart Watch,1,211.45,0,Debit Card,3,FALSE,3.3
+ORD-10512,2026-02-09,CUST-0033,19,Seattle,Electronics,Laptop Stand,1,38.48,10,Credit Card,3,FALSE,4.6
+ORD-10494,2026-05-18,CUST-0532,53,Chicago,Fitness,Resistance Bands,1,31.89,25,Debit Card,6,No,
+ORD-10850,2026-06-19,CUST-0424,21,Denver,Books,Data Science Guide,2,52.56,20,Credit Card,3,TRUE,3.9
+ORD-10887,2026-03-26,CUST-0592,27,New York,Electronics,Bluetooth Speaker,2,149.59,15,Debit Card,5,No,4.8
+ORD-10334,2026-06-18,CUST-0541,57,Phoenix,Clothing,Running Shoes,3,80.57,0,PayPal,5,No,4.0
+ORD-10560,2026-02-11,CUST-0211,22,Boston,Electronics,Laptop Stand,2,76.65,25,Apple Pay,5,N,4.2
+ORD-10723,2026-04-01,CUST-0082,37,Boston,Home,Air Purifier,2,217.39,0,PayPal,4,FALSE,5
+ORD-10816,2026-02-18,CUST-0104,45,Austin,Home,Coffee Maker,1,87.72,0,Cash on Delivery,7,N,4.3
+ORD-10655,2026-02-04,CUST-0503,45,Denver,Home,Desk Lamp,1,87.27,10,Credit Card,7,false,
+ORD-10118,2026-02-04,CUST-0385,34,Austin,Electronics,Wireless Headphones,4,212.57,20,Apple Pay,2,false,4.5
+ORD-10808,2026-06-25,CUST-0391,44,Miami,Clothing,Running Shoes,1,70.34,0,Cash on Delivery,7,Yes,2.5
+ORD-10303,2026-03-07,CUST-0103,29,Boston,Clothing,Backpack,1,123.01,10,Debit Card,3,false,5
+ORD-10830,2026-06-12,CUST-0217,32,Austin,Clothing,Running Shoes,1,131.89,0,PayPal,3,FALSE,3.1
+ORD-10566,2026-02-11,CUST-0093,45,Austin,Home,Storage Box,1,40.52,5,Apple Pay,6,No,3.3
+ORD-10930,2026-01-06,CUST-0075,34,miami,Home,Coffee Maker,1,134.22,10,Credit Card,7,true,3.1
+ORD-10751,2026-06-05,CUST-0103,21,New York,clothing,Winter Jacket,1,218.84,20,PayPal,3,false,4.3
+ORD-10489,2026-04-24,CUST-0040,60,Seattle,Books,Python Handbook,3,53.66,0,Apple Pay,5,FALSE,4.4
+ORD-10185,2026-05-13,CUST-0677,45,Chicago,Home,Desk Lamp,1,96.95,0,Debit Card,1,No,5
+ORD-10901,2026-01-26,CUST-0202,52,Austin,Home,Coffee Maker,2,95.57,5,Apple Pay,5,FALSE,
+ORD-10325,2026-02-05,CUST-0038,37,Austin,Home,Air Purifier,2,175.82,5,Debit Card,1,false,4.6
+ORD-10684,2026-04-25,CUST-0236,47,Chicago,Clothing,Winter Jacket,1,182.86,15,Cash on Delivery,5,No,3.9
+ORD-10370,2026-02-22,CUST-0279,52,Boston,Electronics,Smart Watch,1,175.89,5,Apple Pay,6,N,4.1
+ORD-10838,2026-01-09,CUST-0583,54,Boston,Electronics,Bluetooth Speaker,1,73.20,0,Apple Pay,3,N,4.4
+ORD-10794,2026-02-24,CUST-0346,42,Boston,Books,Python Handbook,3,65.27,0,Debit Card,3,N,4.8
+ORD-10113,2026-05-28,CUST-0630,48,Miami,Books,Python Handbook,1,72.60,0,Cash on Delivery,3,FALSE,4.8
+ORD-10393,2026-04-08,CUST-0127,54,Miami,Home,Coffee Maker,1,161.61,0,Debit Card,5,No,4.2
+ORD-10372,2026-01-19,CUST-0040,39,Miami,Home,Coffee Maker,1,180.53,0,Credit Card,4,false,5
+ORD-10779,2026-06-09,CUST-0613,37,Miami,Fitness,Water Bottle,1,23.49,10,Cash on Delivery,3,No,4.1
+ORD-10426,2026-04-06,CUST-0075,38,,Home,Storage Box,1,27.29,5,Debit Card,6,false,4.1
+ORD-10628,2026-01-18,CUST-0673,54,Austin,Home,Coffee Maker,1,103.67,25,Debit Card,5,No,2.6
+ORD-10577,2026-06-01,CUST-0043,64,Boston,Home,Air Purifier,1,278.05,5,PayPal,1,false,2.7
+ORD-10599,2026-04-24,CUST-0224,57,New York,Home,Desk Lamp,1,24.47,0,Apple Pay,5,FALSE,4.3
+ORD-10754,2026-04-16,CUST-0597,34,Denver,Books,Python Handbook,3,76.77,0,Cash on Delivery,1,FALSE,5
+ORD-10476,06/05/2026,CUST-0695,30,Chicago,Books,Python Handbook,2,45.81,15,PayPal,5,false,4.0
+ORD-10735,2026-01-17,CUST-0335,32,Chicago,Fitness,Resistance Bands,1,17.53,5,Cash on Delivery,4,false,3.5
+ORD-10275,2026-05-14,CUST-0152,31,Phoenix,Electronics,Smart Watch,2,240.16,0,PayPal,3,No,3.6
+ORD-10257,2026-06-19,CUST-0504,40,Austin,Electronics,Laptop Stand,3,65.88,20,Debit Card,4,No,4.8
+ORD-10679,2026-03-04,CUST-0139,25,New York,Home,Air Purifier,1,269.14,0,Debit Card,4,false,3.1
+ORD-10409,2026-02-04,CUST-0365,50,Miami,Fitness,Dumbbell Set,1,167.59,10,Debit Card,4,No,5
+ORD-10852,2026-03-05,CUST-0686,44,New York,Clothing,Backpack,2,77.43,15,Credit Card,2,No,4.3
+ORD-10466,2026-01-30,CUST-0231,36,Austin,Electronics,Bluetooth Speaker,1,143.99,5,Debit Card,7,FALSE,3.7
+ORD-10771,2026-06-27,CUST-0550,47,New York,Home,Coffee Maker,2,111.80,0,Credit Card,4,Yes,3.7
+ORD-10725,2026-05-13,CUST-0493,40,Denver,Electronics,Laptop Stand,1,49.72,15,Cash on Delivery,3,No,5
+ORD-10818,2026-04-04,CUST-0379,29,Chicago,Clothing,Winter Jacket,2,140.99,0,Apple Pay,6,FALSE,5
+ORD-10670,2026-05-28,CUST-0320,26,New York,Clothing,Winter Jacket,1,215.06,0,Apple Pay,4,No,4.5
+ORD-10685,2026-05-24,CUST-0563,30,austin,Clothing,Running Shoes,1,168.12,10,Debit Card,4,FALSE,3.6
+ORD-10743,2026-01-10,CUST-0346,28,Denver,Books,Data Science Guide,1,46.55,5,Credit Card,4,N,4.1
+ORD-10188,2026-02-08,CUST-0235,28,NYC,Electronics,Laptop Stand,1,36.36,20,Apple Pay,6,false,4.5
+ORD-10364,2026-02-15,CUST-0245,18,,Electronics,Bluetooth Speaker,1,43.82,10,Debit Card,5,FALSE,3.5
+ORD-10972,2026-02-10,CUST-0461,18,New York,Electronics,Bluetooth Speaker,1,139.51,10,Credit Card,3,false,3.1
+ORD-10675,2026-04-24,CUST-0209,47,Phoenix,Fitness,Dumbbell Set,2,177.66,0,Apple Pay,3,FALSE,4.4
+ORD-10273,2026-03-24,CUST-0193,24,New York,Books,Data Science Guide,1,51.04,10,Apple Pay,4,No,4.3
+ORD-10600,2026-03-03,CUST-0327,34,New York,Electronics,Bluetooth Speaker,1,130.68,25,Cash on Delivery,4,No,4.0
+ORD-10909,03/23/2026,CUST-0299,38,Austin,fitness,Water Bottle,1,17.06,10,Apple Pay,5,N,4.0
+ORD-10905,2026-05-02,CUST-0599,35,Austin, Home ,Coffee Maker,3,122.89,0,Cash on Delivery,3,FALSE,3.4
+ORD-10226,2026-04-25,CUST-0326,18,Denver,Clothing,Cotton T-Shirt,1,22.03,0,Credit Card,5,N,4.4
+ORD-10854,2026-02-16,CUST-0208,47,Miami,Electronics,Laptop Stand,1,$48.09,0,PayPal,4,N,3.5
+ORD-10050,03/02/2026,CUST-0470,41,New York,Electronics,Bluetooth Speaker,1,41.21,0,Credit Card,8,TRUE,3.1
+ORD-10117,2026-04-23,CUST-0297,49, Boston ,Home,Desk Lamp,3,32.80,15,Cash on Delivery,5,FALSE,5
+ORD-10021,2026-01-28,CUST-0562,44,Austin,Fitness,Yoga Mat,2,31.35,15,Apple Pay,4,false,3.2
+ORD-10899,2026-06-26,CUST-0029,39,New York,Electronics,Laptop Stand,1,70.07,0,Cash on Delivery,5,false,4.5
+ORD-10160,2026-03-19,CUST-0367,27,New York,Fitness,Yoga Mat,1,24.16,5,Apple Pay,6,N,3.6
+ORD-10098,2026-04-30,CUST-0157,33,,Home,Coffee Maker,1,225.82,5,Debit Card,1,FALSE,4.9
+ORD-10240,2026-05-09,CUST-0319,48,New York,Home,Coffee Maker,1,116.82,5,Credit Card,3,No,3.9
+ORD-10404,2026-05-11,CUST-0442,32,Seattle,Home,Desk Lamp,1,27.87,0,Debit Card,5,No,5
+ORD-10144,2026-01-30,CUST-0684,-3,Austin,Clothing,Backpack,1,72.36,5,Credit Card,5,N,4.7
+ORD-10683,2026-05-02,CUST-0464,45,New York,Clothing,Winter Jacket,1,108.13,0,Debit Card,6,FALSE,5
+ORD-10377,2026-04-07,CUST-0498,48,Chicago,Electronics,Wireless Headphones,1,89.92,0,Apple Pay,4,FALSE,4.9
+ORD-10878,2026-01-21,CUST-0656,,Chicago,Home,Coffee Maker,4,107.87,10,Debit Card,8,N,4.4
+ORD-10592,2026-06-09,CUST-0288,29,New York,Clothing,Cotton T-Shirt,3,34.84,15,Debit Card,4,false,3.9
+ORD-10701,2026-01-07,CUST-0637,40,Miami,Clothing,Running Shoes,1,141.19,0,Debit Card,5,N,3.8
+ORD-10047,2026-06-16,CUST-0631,43,Phoenix,Clothing,Cotton T-Shirt,1,19.75,25,Apple Pay,3,false,4.9
+ORD-10518,2026-01-12,CUST-0355,43,Boston,Electronics,Smart Watch,1,246.56,0,Credit Card,5,No,3.4
+ORD-10857,2026-01-08,CUST-0662,65,Boston,Electronics,Smart Watch,2,283.63,20,Apple Pay,5,N,4.4
+ORD-10076,2026-03-24,CUST-0176,43,Seattle,Home,Air Purifier,3,136.35,25,Cash on Delivery,5,N,3.9
+ORD-10862,2026-01-29,CUST-0668,20,New York,Fitness,Resistance Bands,1,27.00,5,Debit Card,3,No,4.3
+ORD-10848,2026-01-06,CUST-0256,22,Boston,Clothing,Winter Jacket,1,122.12,5,Credit Card,1,TRUE,3.0
+ORD-10976,2026-05-21,CUST-0647,35,Chicago,Fitness,Water Bottle,1,35.49,0,PayPal,4,false,
+ORD-10841,2026-03-12,CUST-0103,40,Austin,Clothing,Cotton T-Shirt,1,24.69,10,Debit Card,4,TRUE,4.2
+ORD-10360,05/31/2026,CUST-0356,38,Boston,Fitness,Dumbbell Set,1,156.52,5,PayPal,5,false,4.8
+ORD-10904,2026-02-27,CUST-0598,,Boston,Home,Air Purifier,2,150.56,15,PayPal,3,No,4.3
+ORD-10523,2026-03-19,CUST-0213,45,Denver,Books,Machine Learning Basics,1,62.73,15,Credit Card,4,false,3.8
+ORD-10281,2026-05-22,CUST-0030,42,Austin,Clothing,Cotton T-Shirt,1,42.98,0,Credit Card,2,N,3.7
+ORD-10300,2026-03-22,CUST-0509,52,New York,Clothing,Running Shoes,1,163.06,20,Credit Card,6,FALSE,3.2
+ORD-10349,05/07/2026,CUST-0451,36,miami,Clothing,Running Shoes,1,59.44,0,Debit Card,5,FALSE,5.0
+ORD-10715,2026-06-13,CUST-0553,37,Boston,Electronics,Smart Watch,1,261.73,15,Debit Card,3,N,4.0
+ORD-10129,2026-04-13,CUST-0155,47,Denver,Books,Python Handbook,1,52.25,0,Credit Card,5,N,3.4
+ORD-10326,2026-06-11,CUST-0558,51,Denver,Clothing,Running Shoes,5,154.89,20,Cash on Delivery,5,N,2.6
+ORD-10660,2026-01-10,CUST-0542,39,Phoenix,Books,Productivity Journal,2,27.26,10,Cash on Delivery,3,false,4.1
+ORD-10468,2026-04-02,CUST-0258,44,New York, Clothing ,Cotton T-Shirt,1,34.00,0,Apple Pay,1,TRUE,2.7
+ORD-10165,2026-01-03,CUST-0458,30,Denver,Electronics,Wireless Headphones,2,105.68,15,PayPal,6,false,2.7
+ORD-10666,2026-01-17,CUST-0601,,Miami,Books,Python Handbook,1,46.11,5,Credit Card,6,false,4.7
+ORD-10918,2026-04-18,CUST-0241,41,Miami,Clothing,Backpack,5,115.10,0,PayPal,4,FALSE,5
+ORD-10261,2026-05-06,CUST-0594,41,Miami,Books,Data Science Guide,1,82.56,10,Debit Card,1,N,4.3
+ORD-10154,2026-05-30,CUST-0265,53,Phoenix,Home,Desk Lamp,2,66.90,0,Cash on Delivery,4,N,4.2
+ORD-10824,2026-02-26,CUST-0026,27, Seattle ,Books,Data Science Guide,3,62.77,0,PayPal,2,No,3.9
+ORD-10732,2026-02-03,CUST-0622,45,New York,Electronics,Wireless Headphones,1,166.60,10,Debit Card,90,N,3.8
+ORD-10182,2026-05-10,CUST-0138,42,Denver,Books,Python Handbook,2,69.63,10,Apple Pay,6,FALSE,3.9
+ORD-10105,2026-06-08,CUST-0106,45,Miami,Fitness,Yoga Mat,1,33.03,0,Credit Card,4,false,
+ORD-10238,04/29/2026,CUST-0348,57,Miami,Clothing,Cotton T-Shirt,2,29.07,10,Apple Pay,2,No,
+ORD-10402,2026-04-20,CUST-0204,40,Seattle,Fitness,Dumbbell Set,4,159.61,5,Apple Pay,1,false,3.0
+ORD-10400,04/20/2026,CUST-0033,28,Austin,Home,Storage Box,3,31.85,0,Debit Card,4,FALSE,3.6
+ORD-10657,2026-04-18,CUST-0594,43,New York,Home,Coffee Maker,2,98.97,30,Debit Card,4,FALSE,4.7
+ORD-10919,2026-01-22,CUST-0157,48,Austin,Fitness,Water Bottle,1,23.07,0,Debit Card,7,false,3.3
+ORD-10270,2026-05-10,CUST-0492,27,Seattle,Electronics,Laptop Stand,1,58.99,5,PayPal,2,No,4.5
+ORD-10648,2026-01-11,CUST-0628,,AUSTIN,Electronics,Laptop Stand,3,80.59,5,Apple Pay,5,FALSE,4.5
+ORD-10313,2026-06-14,CUST-0443,38,Boston,Electronics,Wireless Headphones,1,214.68,10,PayPal,2,false,3.9
+ORD-10941,2026-03-17,CUST-0424,36,,Home,Desk Lamp,1,90.23,0,Cash on Delivery,3,N,5
+ORD-10186,2026-01-30,CUST-0614,36,Chicago,Home,Storage Box,1,29.72,0,Cash on Delivery,1,false,4.3
+ORD-10108,03/23/2026,CUST-0449,50,Boston,Electronics,Laptop Stand,1,69.48,5,PayPal,4,N,4.1
+ORD-10057,2026-03-22,CUST-0348,29,Phoenix,Home,Desk Lamp,1,67.00,10,Debit Card,3,TRUE,3.6
+ORD-10365,2026-01-08,CUST-0439,45,Austin,Electronics,Laptop Stand,5,46.58,0,Credit Card,4,false,
+ORD-10596,2026-05-01,CUST-0683,57,Boston,Home,Air Purifier,1,96.56,10,PayPal,10,No,2.9
+ORD-10765,2026-04-13,CUST-0596,60,Miami,Clothing,Running Shoes,1,125.14,0,Apple Pay,5,N,4.2
+ORD-10444,2026-01-10,CUST-0506,41,Boston,Clothing,Backpack,3,121.30,0,Credit Card,4,false,4.3
+ORD-10745,2026-01-25,CUST-0629,27,Austin,HOME,Desk Lamp,1,58.03,0,Debit Card,6,FALSE,
+ORD-10530,2026-06-25,CUST-0395,38,miami,Home,Air Purifier,1,296.84,15,Credit Card,2,false,3.8
+ORD-10250,2026-05-28,CUST-0477,31,Chicago,Electronics,Wireless Headphones,1,203.26,10,Cash on Delivery,5,FALSE,4.8
+ORD-10647,2026-01-05,CUST-0080,40,Chicago,Home,Air Purifier,3,278.77,0,Cash on Delivery,2,false,4.9
+ORD-10812,2026-02-03,CUST-0136,39,Chicago,Books,Python Handbook,1,49.90,20,Credit Card,4,N,4.0
+ORD-10667,2026-06-18,CUST-0088,,Seattle,Clothing,Winter Jacket,3,211.73,5,Debit Card,3,false,4.3
+ORD-10801,2026-01-17,CUST-0035,51,Austin,Home,Storage Box,1,23.10,10,Credit Card,5,No,4.2
+ORD-10311,2026-02-01,CUST-0027,22,Seattle,Electronics,Smart Watch,1,184.01,0,PayPal,6,FALSE,2.8
+ORD-10034,2026-03-10,CUST-0331,23,Denver,Electronics,Smart Watch,2,148.28,0,Cash on Delivery,5,false,3.9
+ORD-10858,2026-06-20,CUST-0588,24,Chicago,Electronics,Bluetooth Speaker,2,64.18,5,Cash on Delivery,2,FALSE,3.6
+ORD-10876,2026-04-19,CUST-0189,42,Austin,Electronics,Bluetooth Speaker,1,169.08,15,Debit Card,3,N,4.0
+ORD-10299,2026-01-30,CUST-0021,18,Seattle,Electronics,Smart Watch,1,136.48,15,Credit Card,3,false,4.9
+ORD-10802,2026-05-26,CUST-0224,29,Chicago,Home,Coffee Maker,4,61.22,0,Debit Card,2,N,5
+ORD-10926,2026-06-11,CUST-0644,54,Chicago,Home,Desk Lamp,2,90.31,0,Credit Card,4,No,3.3
+ORD-10343,2026-03-12,CUST-0256,64,Phoenix,Clothing,Backpack,1,83.72,5,Debit Card,4,No,4.0
+ORD-10387,2026-04-07,CUST-0669,40,MIAMI,Electronics,Smart Watch,4,244.32,15,Apple Pay,5,N,3.8
+ORD-10477,2026-04-19,CUST-0371,44,Chicago,Clothing,Backpack,1,88.42,5,PayPal,5,FALSE,4.6
+ORD-10420,2026-06-24,CUST-0402,34,Seattle,Electronics,Laptop Stand,4,54.07,10,Debit Card,3,N,3.5
+ORD-10470,2026-06-19,CUST-0107,32,Chicago,Books,Machine Learning Basics,3,35.55,5,Credit Card,5,No,3.0
+ORD-10552,2026-04-06,CUST-0030,38,Austin,Books,Machine Learning Basics,1,78.93,5,Credit Card,4,FALSE,3.6
+ORD-10016,2026-04-16,CUST-0409,33,Chicago,Electronics,Bluetooth Speaker,2,$159.97,15,PayPal,6,N,4.0
+ORD-10115,2026-06-08,CUST-0469,24,PHOENIX,Home,Coffee Maker,1,120.04,0,Cash on Delivery,6,N,4.9
+ORD-10821,2026-01-04,CUST-0309,37,Denver,Electronics,Smart Watch,1,393.83,0,PayPal,2,No,5
+ORD-10923,2026-05-09,CUST-0319,36,Boston,Electronics,Bluetooth Speaker,3,109.38,0,Debit Card,,FALSE,4.2
+ORD-10865,2026-05-09,CUST-0445,43,Miami,Electronics,Smart Watch,1,233.05,15,Cash on Delivery,5,N,6
+ORD-10025,2026-03-13,CUST-0578,50,New York,home,Coffee Maker,2,200.43,0,Debit Card,5,No,4.0
+ORD-10868,2026-04-01,CUST-0547,36,Phoenix,Home,Desk Lamp,4,55.42,15,Apple Pay,6,false,3.3
+ORD-10171,2026-04-08,CUST-0244,38,Denver,Fitness,Yoga Mat,1,58.89,0,Cash on Delivery,4,false,3.6
+ORD-10893,2026-06-16,CUST-0420,38,Boston,Clothing,Backpack,1,35.44,20,PayPal,4,FALSE,4.9
+ORD-10947,2026-05-19,CUST-0346,39,Austin,Electronics,Bluetooth Speaker,1,43.84,0,PayPal,6,N,3.5
+ORD-10609,2026-01-05,CUST-0136,22,Miami,Fitness,Dumbbell Set,1,179.16,5,Apple Pay,3,No,4.6
+ORD-10934,2026-05-07,CUST-0020,33,Miami,Books,Productivity Journal,1,16.07,0,Debit Card,4,false,3.2
+ORD-10211,2026-02-02,CUST-0557,38,Boston,Books,Python Handbook,1,44.84,5,PayPal,3,N,3.6
+ORD-10770,2026-04-08,CUST-0186,35,Boston,Electronics,Laptop Stand,2,79.67,0,Apple Pay,5,FALSE,3.9
+ORD-10442,2026-02-25,CUST-0623,40, Miami ,Home,Desk Lamp,2,51.90,15,Credit Card,5,FALSE,3.9
+ORD-10109,2026-04-15,CUST-0112,29,Phoenix,CLOTHING,Running Shoes,2,75.70,0,Debit Card,4,No,4.5
+ORD-10672,2026-02-13,CUST-0353,48,Denver,Home,Air Purifier,2,261.66,10,Debit Card,5,FALSE,3.0
+ORD-10138,2026-01-24,CUST-0075,53,AUSTIN,Electronics,Wireless Headphones,1,181.28,0,PayPal,2,FALSE,3.7
+ORD-10949,2026-02-01,CUST-0471,28,BOSTON,Books,Data Science Guide,1,92.96,0,PayPal,4,false,4.5
+ORD-10319,2026-02-21,CUST-0238,27,Phoenix,Clothing,Winter Jacket,1,220.01,5,Credit Card,4,false,4.3
+ORD-10024,2026-01-08,CUST-0217,18,Chicago,Electronics,Laptop Stand,1,67.81,15,Apple Pay,5,FALSE,4.9
+ORD-10969,2026-05-09,CUST-0023,30,Austin,Home,Air Purifier,2,231.01,15,PayPal,6,FALSE,4.1
+ORD-10602,2026-04-26,CUST-0223,23,,Home,Coffee Maker,1,184.44,5,Credit Card,2,N,5
+ORD-10126,2026-01-15,CUST-0381,45,Austin,Books,Data Science Guide,1,90.48,0,Debit Card,6,N,4.9
+ORD-10932,2026-04-19,CUST-0237,45,Miami,Home,Desk Lamp,1,84.71,15,Cash on Delivery,3,N,4.2
+ORD-10232,2026-03-27,CUST-0013,56,Boston,Home,Air Purifier,1,$227.50,0,Apple Pay,5,FALSE,4.5
+ORD-10033,2026-02-10,CUST-0118,48,Denver,Electronics,Wireless Headphones,1,172.84,0,Cash on Delivery,2,false,4.8
+ORD-10914,2026-06-26,CUST-0479,27,Chicago,Books,Python Handbook,1,75.03,10,Debit Card,8,N,2.7
+ORD-10022,2026-04-26,CUST-0220,36,Denver,Clothing,Backpack,1,58.24,10,Credit Card,4,N,3.0
+ORD-10551,2026-06-16,CUST-0063,48,,Clothing,Backpack,1,128.97,0,Cash on Delivery,3,No,3.5
+ORD-10163,2026-04-27,CUST-0627,53,Chicago,Electronics,Laptop Stand,1,49.69,15,Credit Card,5,FALSE,2.9
+ORD-10120,2026-05-25,CUST-0163,,Phoenix,Home,Air Purifier,3,254.54,20,PayPal,4,FALSE,5
+ORD-10729,2026-02-12,CUST-0085,25,Boston,Home,Storage Box,1,38.13,5,Apple Pay,8,No,3.5
+ORD-10992,2026-01-13,CUST-0698,28,Denver,Clothing,Running Shoes,1,129.54,20,Debit Card,,No,4.1
+ORD-10009,2026-03-04,CUST-0256,20,New York,Electronics,Laptop Stand,2,76.68,0,Credit Card,6,false,4.3
+ORD-10686,2026-04-20,CUST-0031,34,Austin,Clothing,Running Shoes,1,159.55,0,Credit Card,4,FALSE,3.9
+ORD-10763,2026-02-22,CUST-0508,42,Denver,Fitness,Resistance Bands,2,13.78,0,Debit Card,3,FALSE,2.5
+ORD-10792,2026-04-03,CUST-0517,35,Chicago,Home,Desk Lamp,1,85.27,15,Cash on Delivery,5,Yes,2.9
+ORD-10826,2026-02-01,CUST-0676,31,Chicago,Clothing,Winter Jacket,1,184.81,0,Debit Card,7,TRUE,3.5
+ORD-10410,2026-02-15,CUST-0160,33,Boston,Books,Machine Learning Basics,1,32.89,10,Apple Pay,4,false,5.0
+ORD-10954,2026-05-28,CUST-0533,30,Miami,Home,Coffee Maker,1,94.52,0,PayPal,4,No,3.2
+ORD-10522,2026-01-11,CUST-0444,20,Boston,Electronics,Laptop Stand,1,48.86,0,Credit Card,3,No,3.1
+ORD-10074,2026-05-21,CUST-0627,31,Miami, Fitness ,Yoga Mat,1,72.37,15,Credit Card,1,N,5
+ORD-10758,2026-02-18,CUST-0402,34,Austin,Clothing,Winter Jacket,1,93.47,10,Cash on Delivery,3,false,3.9
+ORD-10152,2026-06-14,CUST-0494,48,Boston,Fitness,Dumbbell Set,1,183.32,15,Credit Card,5,No,
+ORD-10242,2026-03-11,CUST-0632,46,Miami,HOME,Storage Box,1,38.06,0,PayPal,8,false,4.6
+ORD-10617,04/27/2026,CUST-0288,38,New York,Electronics,Smart Watch,3,285.54,5,PayPal,4,No,5
+ORD-10302,2026-03-20,CUST-0398,18,Seattle,Home,Storage Box,1,47.77,10,Credit Card,5,false,3.0
+ORD-10263,2026-01-17,CUST-0379,54,Austin,Fitness,Resistance Bands,2,24.92,15,Cash on Delivery,7,N,3.7
+ORD-10395,2026-06-25,CUST-0313,33,Seattle,Electronics,Wireless Headphones,1,105.43,0,Credit Card,2,Y,4.2
+ORD-10591,2026-02-03,CUST-0219,44,New York,Home,Air Purifier,2,191.20,10,PayPal,4,N,
+ORD-10574,2026-05-27,CUST-0348,42,Austin,Electronics,Laptop Stand,2,68.86,15,Apple Pay,5,No,2.5
+ORD-10681,2026-06-18,CUST-0643,43,Seattle,Fitness,Resistance Bands,2,35.50,20,Cash on Delivery,1,No,4.4
+ORD-10537,2026-05-22,CUST-0453,36,Seattle,Electronics,Bluetooth Speaker,1,143.04,10,Credit Card,8,Yes,2.6
+ORD-10090,2026-05-03,CUST-0064,34,Seattle,Electronics,Smart Watch,1,330.89,10,Cash on Delivery,5,No,3.1
+ORD-10499,2026-06-07,CUST-0321,22,Austin,Electronics,Laptop Stand,2,58.50,15,Debit Card,4,false,3.8
+ORD-10682,2026-02-19,CUST-0158,46,AUSTIN,Electronics,Bluetooth Speaker,1,60.97,10,Credit Card,4,false,4.2
+ORD-10167,2026-04-26,CUST-0221,35,New York,Fitness,Dumbbell Set,1,162.90,0,Apple Pay,2,false,5
+ORD-10664,2026-01-06,CUST-0079,47,Austin,Fitness,Water Bottle,1,37.14,10,Debit Card,4,No,3.9
+ORD-10457,2026-04-21,CUST-0257,30,New York,Electronics,Smart Watch,1,150.79,0,Debit Card,3,N,4.2
+ORD-10795,2026-04-14,CUST-0416,42,Denver,Home,Desk Lamp,3,97.43,5,Debit Card,4,FALSE,3.2
+ORD-10502,2026-01-03,CUST-0354,39,Seattle,Fitness,Water Bottle,1,16.84,5,Credit Card,8,N,4.9
+ORD-10037,2026-06-09,CUST-0473,,New York,ELECTRONICS,Bluetooth Speaker,2,126.56,10,Credit Card,5,No,4.9
+ORD-10478,2026-02-01,CUST-0066,39,Chicago,fitness,Yoga Mat,1,58.31,15,Apple Pay,4,FALSE,3.9
+ORD-10030,2026-03-01,CUST-0184,31,Seattle,Electronics,Bluetooth Speaker,1,65.96,0,PayPal,4,FALSE,4.1
+ORD-10570,2026-03-08,CUST-0099,57,Seattle,Fitness,Water Bottle,2,38.51,15,Cash on Delivery,5,N,2.8
+ORD-10150,2026-01-15,CUST-0353,61,Boston,Clothing,Winter Jacket,1,156.60,20,Debit Card,4,FALSE,3.8
+ORD-10483,2026-04-03,CUST-0084,40,Austin,Home,Coffee Maker,1,154.28,0,Apple Pay,3,No,4.8
+ORD-10804,2026-02-17,CUST-0365,30,seattle,Electronics,Bluetooth Speaker,1,126.88,10,Debit Card,7,No,3.9
+ORD-10615,2026-05-06,CUST-0377,39,Chicago,Fitness,Resistance Bands,1,30.89,15,Debit Card,2,No,2.7
+ORD-10890,2026-03-31,CUST-0352,34,New York,Fitness,Dumbbell Set,1,157.53,0,Cash on Delivery,5,Yes,2.0
+ORD-10785,2026-04-05,CUST-0484,23,Boston,Electronics,Wireless Headphones,2,208.24,5,Cash on Delivery,3,No,3.9
+ORD-10714,2026-03-17,CUST-0192,38,Seattle,Electronics,Laptop Stand,1,87.28,0,Credit Card,5,N,4.5
+ORD-10267,2026-05-05,CUST-0056,38,Seattle,Electronics,Wireless Headphones,1,91.05,0,Apple Pay,2,false,4.5
+ORD-10173,2026-02-19,CUST-0641,29,Denver,Books,Data Science Guide,1,45.65,10,Cash on Delivery,5,No,4.4
+ORD-10229,06/07/2026,CUST-0044,37,Miami,Electronics,Laptop Stand,1,45.79,5,Debit Card,4,true,4.2
+ORD-10614,2026-06-01,CUST-0469,28,Denver,Clothing,Winter Jacket,2,140.36,0,Apple Pay,,FALSE,
+ORD-10554,2026-03-07,CUST-0256,25,Seattle,Home,Coffee Maker,1,170.58,0,Debit Card,5,No,3.8
+ORD-10796,2026-03-27,CUST-0333,47,Miami,Fitness,Dumbbell Set,1,171.45,20,Credit Card,7,FALSE,3.1
+ORD-10482,2026-05-18,CUST-0119,41,Phoenix,Clothing,Backpack,2,114.67,5,Debit Card,4,TRUE,2.5
+ORD-10625,2026-04-27,CUST-0549,35,Boston,Books,Python Handbook,1,45.87,10,Credit Card,3,false,4.2
+ORD-10597,2026-01-06,CUST-0647,,New York,Clothing,Running Shoes,2,155.75,0,PayPal,6,false,
+ORD-10221,2026-03-04,CUST-0046,29,Miami,Clothing,Winter Jacket,1,211.05,0,Debit Card,5,false,3.8
+ORD-10864,2026-05-21,CUST-0250,49,Austin,Electronics,Smart Watch,2,381.54,5,Debit Card,1,false,3.1
+ORD-10778,2026-03-08,CUST-0515,26, Phoenix ,Electronics,Bluetooth Speaker,1,46.49,5,Cash on Delivery,2,false,5
+ORD-10089,2026-03-02,CUST-0377,33,New York,Electronics,Laptop Stand,1,42.09,0,Cash on Delivery,2,FALSE,3.7
+ORD-10052,2026-03-28,CUST-0601,47,Austin,Clothing,Backpack,2,72.48,10,Cash on Delivery,5,No,3.7
+ORD-10181,2026-03-05,CUST-0270,32,Phoenix,Electronics,Bluetooth Speaker,2,138.71,10,Credit Card,4,N,4.7
+ORD-10253,2026-06-18,CUST-0216,46,New York,Electronics,Smart Watch,1,347.12,0,Cash on Delivery,4,N,3.2
+ORD-10892,2026-04-09,CUST-0468,59,New York,Electronics,Bluetooth Speaker,2,72.52,5,Credit Card,6,N,3.0
+ORD-10886,2026-06-01,CUST-0595,22,New York,Clothing,Running Shoes,1,$76.22,5,Cash on Delivery,3,FALSE,4.0
+ORD-10389,2026-03-18,CUST-0186,39,Phoenix,Home,Coffee Maker,1,75.91,0,Cash on Delivery,7,No,3.1
+ORD-10872,2026-01-03,CUST-0227,44,PHOENIX,Fitness,Water Bottle,1,16.61,15,Credit Card,4,No,4.2
+ORD-10805,2026-05-11,CUST-0332,43,Chicago,Electronics,Laptop Stand,1,25.89,20,Cash on Delivery,6,false,4.4
+ORD-10520,2026-04-19,CUST-0259,62, Denver ,ELECTRONICS,Smart Watch,1,232.54,10,Apple Pay,3,FALSE,3.2
+ORD-10525,2026-03-30,CUST-0031,29,New York,Home,Storage Box,2,17.62,15,Debit Card,2,false,4.2
+ORD-10268,2026-02-15,CUST-0619,,Austin,Electronics,Laptop Stand,1,33.73,10,Debit Card,1,FALSE,4.8
+ORD-10341,2026-02-26,CUST-0067,41,Boston,Books,Machine Learning Basics,1,60.15,0,Cash on Delivery,3,N,5
+ORD-10256,2026-06-25,CUST-0114,39,Seattle,Electronics,Wireless Headphones,1,116.30,0,Debit Card,6,N,4.2
+ORD-10759,2026-06-20,CUST-0342,52,New York,Clothing,Backpack,2,60.11,10,Apple Pay,4,N,
+ORD-10938,06/21/2026,CUST-0486,38,Seattle,Fitness,Water Bottle,2,33.53,5,Debit Card,8,N,4.7
+ORD-10674,2026-06-25,CUST-0421,39,New York,Books,Python Handbook,1,77.26,0,Apple Pay,4,FALSE,
+ORD-10260,2026-01-21,CUST-0198,28,Seattle,Home,Storage Box,2,40.14,0,Credit Card,1,No,2.4
+ORD-10737,2026-05-27,CUST-0116,,Phoenix,Electronics,Wireless Headphones,1,226.12,10,Debit Card,6,false,3.6
+ORD-10990,2026-06-27,CUST-0081,44,Chicago,Clothing,Running Shoes,2,108.62,0,PayPal,10,FALSE,4.3
+ORD-10634,2026-06-21,CUST-0211,29,Miami,Electronics,Laptop Stand,2,74.17,20,Cash on Delivery,1,N,4.3
+ORD-10784,2026-04-19,CUST-0634,56,NYC,Clothing,Backpack,1,41.94,20,Apple Pay,5,FALSE,2.9
+ORD-10535,2026-06-21,CUST-0208,43,,Clothing,Running Shoes,4,100.08,0,PayPal,4,N,4.6
+ORD-10183,2026-04-12,CUST-0238,39,Austin,Home,Desk Lamp,1,24.79,0,Credit Card,9,false,3.2
+ORD-10870,2026-06-08,CUST-0416,,Phoenix,Fitness,Resistance Bands,1,30.66,30,PayPal,4,TRUE,
+ORD-10882,2026-05-23,CUST-0232,40,Boston,Home,Air Purifier,1,255.82,5,Apple Pay,6,FALSE,5
+ORD-10528,2026-04-29,CUST-0625,45,Seattle,Electronics,Bluetooth Speaker,2,134.67,0,Debit Card,2,FALSE,3.5
+ORD-10663,2026-05-09,CUST-0082,23,Denver,Clothing,Running Shoes,3,$146.93,15,PayPal,5,false,2.7
+ORD-10068,2026-02-17,CUST-0596,36,Chicago,electronics,Laptop Stand,2,30.48,30,PayPal,7,Yes,2.5
+ORD-10206,2026-04-12,CUST-0071,43,Seattle,Clothing,Backpack,1,102.20,10,Debit Card,6,N,3.9
+ORD-10197,06/07/2026,CUST-0554,58,Denver,Fitness,Water Bottle,1,35.14,25,Credit Card,5,false,3.4
+ORD-10043,01/19/2026,CUST-0282,43,Boston,Fitness,Resistance Bands,1,22.09,10,Credit Card,3,false,3.5
+ORD-10604,2026-02-25,CUST-0065,25,Boston,Home,Coffee Maker,1,61.20,0,Credit Card,5,false,3.2
+ORD-10960,2026-04-19,CUST-0102,31,Seattle,Electronics,Bluetooth Speaker,1,154.66,10,Apple Pay,1,N,4.0
+ORD-10891,2026-04-13,CUST-0462,39,Chicago,Home,Coffee Maker,1,133.78,0,Debit Card,3,FALSE,5
+ORD-10294,2026-02-02,CUST-0313,32,New York,Electronics,Wireless Headphones,2,138.31,10,Credit Card,4,Yes,3.9
+ORD-10691,2026-04-11,CUST-0275,35,Austin,Books,Python Handbook,1,55.43,20,Debit Card,7,false,3.2
+ORD-10279,2026-02-19,CUST-0454,36,Boston,Clothing,Backpack,1,91.70,5,PayPal,7,false,4.2
+ORD-10430,2026-01-20,CUST-0462,,Miami,Books,Data Science Guide,2,69.71,0,Debit Card,7,No,4.3
+ORD-10553,2026-01-09,CUST-0618,41,Miami,Home,Coffee Maker,2,83.54,5,Credit Card,1,N,4.0
+ORD-10062,2026-03-21,CUST-0521,35,Boston,Fitness,Dumbbell Set,4,153.77,5,PayPal,2,false,4.8
+ORD-10748,2026-02-05,CUST-0501,32,New York,Home,Desk Lamp,2,42.83,5,Debit Card,3,No,
+ORD-10203,2026-01-17,CUST-0036,52,New York,Home,Desk Lamp,3,59.49,0,PayPal,4,No,3.1
+ORD-10823,2026-03-23,CUST-0542,56,Denver,Home,Storage Box,1,25.42,25,Apple Pay,3,No,5
+ORD-10541,2026-03-10,CUST-0468,35,Miami,Clothing,Backpack,1,59.71,25,PayPal,5,N,3.3
+ORD-10799,2026-02-24,CUST-0363,,Miami,Home,Storage Box,3,46.43,20,Cash on Delivery,2,No,5
+ORD-10471,2026-06-16,CUST-0563,59,Seattle,HOME,Air Purifier,1,189.29,15,Debit Card,5,false,3.6
+ORD-10837,2026-05-03,CUST-0437,19,Phoenix,Books,Machine Learning Basics,1,34.85,0,Credit Card,6,FALSE,3.7
+ORD-10937,2026-01-12,CUST-0517,56,Seattle,Electronics,Bluetooth Speaker,1,99.01,0,Apple Pay,1,false,4.8
+ORD-10515,03/18/2026,CUST-0309,46,Chicago,Electronics,Smart Watch,3,389.61,25,PayPal,6,N,5
+ORD-10002,2026-02-25,CUST-0072,25,Chicago,Home,Air Purifier,4,159.68,0,Credit Card,4,N,4.6
+ORD-10719,2026-03-26,CUST-0291,35,Denver,Clothing,Running Shoes,2,173.17,10,PayPal,5,No,5
+ORD-10982,2026-06-04,CUST-0603,47,Boston,Clothing,Winter Jacket,1,110.37,25,Cash on Delivery,5,N,4.5
+ORD-10593,2026-04-24,CUST-0379,18,Miami,Clothing,Winter Jacket,1,85.69,20,Credit Card,2,No,4.3
+ORD-10694,2026-04-16,CUST-0477,33,Chicago,Home,Storage Box,2,43.93,5,Cash on Delivery,4,N,2.4
+ORD-10877,2026-03-26,CUST-0548,29,Denver,Electronics,Wireless Headphones,1,237.42,10,Debit Card,3,N,5
+ORD-10099,2026-05-26,CUST-0537,55,Phoenix,Home,Coffee Maker,2,143.88,10,Credit Card,4,No,3.5
+ORD-10397,2026-04-14,CUST-0053,18,Chicago,Fitness,Yoga Mat,1,29.60,15,Apple Pay,6,FALSE,3.9
+ORD-10708,2026-01-26,CUST-0031,36,New York,Home,Coffee Maker,2,175.56,0,Debit Card,3,No,3.1
+ORD-10455,2026-05-31,CUST-0311,29,PHOENIX,Clothing,Backpack,1,128.43,0,Apple Pay,6,N,4.1
+ORD-10631,2026-01-11,CUST-0077,20,Austin,Home,Coffee Maker,3,191.71,0,Apple Pay,2,false,2.7
+ORD-10333,05/19/2026,CUST-0488,55,Denver,Clothing,Cotton T-Shirt,1,37.80,5,Cash on Delivery,4,N,4.3
+ORD-10026,2026-04-05,CUST-0105,18,New York,Home,Storage Box,1,34.47,10,PayPal,4,N,4.8
+ORD-10401,06/20/2026,CUST-0243,39,Boston,Fitness,Water Bottle,5,15.21,5,Credit Card,1,No,4.3
+ORD-10278,02/05/2026,CUST-0694,50,Miami,Books,Python Handbook,2,34.84,0,Credit Card,4,false,4.2
+ORD-10722,2026-06-19,CUST-0472,,Chicago,Fitness,Yoga Mat,3,39.98,30,Cash on Delivery,3,false,3.3
+ORD-10314,2026-04-02,CUST-0664,29,Boston,Clothing,Winter Jacket,2,220.45,5,Debit Card,6,N,4.5
+ORD-10411,04/05/2026,CUST-0466,18,Austin,Electronics,Laptop Stand,1,55.66,5,Apple Pay,1,N,
+ORD-10379,2026-04-05,CUST-0357,,Miami,Clothing,Winter Jacket,1,195.65,20,Apple Pay,2,Yes,3.3
+ORD-10929,2026-04-01,CUST-0467,46,Seattle,ELECTRONICS,Bluetooth Speaker,1,174.84,0,PayPal,5,FALSE,4.5
+ORD-10205,2026-03-20,CUST-0194,31,Chicago,Books,Productivity Journal,1,19.46,0,Apple Pay,8,FALSE,3.7
+ORD-10079,2026-03-25,CUST-0293,49,New York,HOME,Air Purifier,3,240.44,0,Cash on Delivery,7,false,5
+ORD-10394,2026-05-31,CUST-0489,27,New York,Fitness,Dumbbell Set,2,122.44,5,Cash on Delivery,5,false,4.6
+ORD-10815,2026-05-27,CUST-0663,38,Phoenix,Clothing,Running Shoes,1,106.25,0,Cash on Delivery,4,FALSE,4.6
+ORD-10835,2026-02-25,CUST-0243,44,Boston,Fitness,Water Bottle,1,23.51,20,Debit Card,5,FALSE,
+ORD-10907,2026-02-02,CUST-0448,38,Seattle,HOME,Coffee Maker,1,123.49,0,PayPal,6,No,3.9
+ORD-10298,2026-05-25,CUST-0263,58,Denver,Electronics,Laptop Stand,2,28.83,0,Cash on Delivery,4,N,4.1
+ORD-10567,2026-06-13,CUST-0634,54,Austin,Home,Coffee Maker,1,124.06,0,Credit Card,4,false,3.4
+ORD-10060,2026-04-29,CUST-0041,30,Seattle,Fitness,Water Bottle,1,37.76,10,Debit Card,5,Y,4.2
+ORD-10713,2026-01-01,CUST-0593,24,Miami,Electronics,Smart Watch,1,188.10,5,PayPal,6,N,2.0
+ORD-10558,2026-02-06,CUST-0103,51,Austin,Home,Air Purifier,2,135.59,0,Debit Card,4,N,3.4
+ORD-10210,2026-04-12,CUST-0661,41,Miami,Books,Python Handbook,2,29.45,0,Debit Card,1,FALSE,3.3
+ORD-10680,2026-04-05,CUST-0046,38,Phoenix,Books,Data Science Guide,1,50.39,20,Apple Pay,5,N,5
+ORD-10747,2026-01-09,CUST-0253,53,Miami,Electronics,Bluetooth Speaker,1,56.46,10,PayPal,6,N,3.5
+ORD-10539,2026-06-15,CUST-0351,18,Austin,Home,Storage Box,1,44.09,0,Cash on Delivery,4,false,5.0
+ORD-10514,2026-04-13,CUST-0608,40,Chicago,Home,Coffee Maker,1,100.41,10,Credit Card,2,false,3.4
+ORD-10526,2026-06-09,CUST-0585,36,Phoenix,Fitness,Resistance Bands,1,25.10,30,PayPal,5,Yes,4.3
+ORD-10066,2026-03-02,CUST-0082,50,Miami,Home,Storage Box,1,15.02,0,Credit Card,5,No,4.9
+ORD-10504,2026-06-07,CUST-0335,38,Austin,Books,Machine Learning Basics,2,58.98,0,PayPal,,false,4.2
+ORD-10915,2026-06-13,CUST-0647,44,New York,Books,Machine Learning Basics,4,55.46,0,PayPal,6,N,3.6
+ORD-10473,2026-03-14,CUST-0376,32,New York,Electronics,Smart Watch,1,223.41,10,Cash on Delivery,4,FALSE,4.7
+ORD-10843,2026-03-13,CUST-0195,41,Miami,Electronics,Bluetooth Speaker,1,157.76,5,PayPal,7,false,4.3
+ORD-10350,2026-01-12,CUST-0313,46,SEATTLE,Fitness,Dumbbell Set,4,78.87,0,Apple Pay,1,N,
+ORD-10166,2026-06-17,CUST-0574,20,Denver,Electronics,Laptop Stand,1,50.82,0,Cash on Delivery,4,FALSE,4.6
+ORD-10177,2026-01-10,CUST-0367,38,Boston,Home,Storage Box,1,14.01,15,Cash on Delivery,2,No,
+ORD-10842,2026-05-27,CUST-0039,25,Denver,Electronics,Wireless Headphones,1,89.40,0,Debit Card,1,N,4.3
+ORD-10510,2026-03-29,CUST-0253,53,Austin,Fitness,Yoga Mat,1,69.00,0,PayPal,3,No,5
+ORD-10649,2026-03-14,CUST-0096,21,New York,Home,Storage Box,1,41.65,10,Cash on Delivery,-2,N,3.0
+ORD-10544,2026-05-27,CUST-0480,32,New York,Home,Storage Box,1,36.45,5,Debit Card,7,FALSE,3.6
+ORD-10198,2026-06-25,CUST-0375,40,Seattle,Home,Coffee Maker,2,136.72,0,Debit Card,2,FALSE,4.2
+ORD-10691,2026-04-11,CUST-0275,35,Austin,Books,Python Handbook,1,55.43,20,Debit Card,7,false,3.2
+ORD-10768,2026-06-02,CUST-0421,37,Chicago,Electronics,Wireless Headphones,2,176.31,15,Credit Card,2,false,4.7
+ORD-10448,2026-02-03,CUST-0247,37,Seattle,Fitness,Yoga Mat,1,40.18,30,Credit Card,5,No,2.6
+ORD-10462,2026-06-12,CUST-0476,37,Seattle,Electronics,Smart Watch,1,167.26,10,Apple Pay,5,No,2.8
+ORD-10742,2026-01-14,CUST-0203,42,Austin,Books,Data Science Guide,1,81.28,10,Cash on Delivery,4,N,3.8
+ORD-10075,2026-05-03,CUST-0531,21,Miami,Electronics,Laptop Stand,1,74.23,15,Debit Card,9,No,4.5
+ORD-10971,2026-05-11,CUST-0626,27,Miami,Clothing,Winter Jacket,2,92.62,30,PayPal,6,FALSE,2.3
+ORD-10922,2026-01-05,CUST-0240,20,New York,Fitness,Resistance Bands,4,33.10,0,PayPal,1,false,4.8
+ORD-10738,2026-02-05,CUST-0622,56,NEW YORK,Home,Storage Box,1,32.66,20,Apple Pay,7,false,4.6
+ORD-10898,2026-05-20,CUST-0068,41,Austin,Clothing,Winter Jacket,1,101.65,0,Credit Card,6,FALSE,4.4
+ORD-10348,2026-04-19,CUST-0108,42,Phoenix,Home,Desk Lamp,1,97.24,10,Apple Pay,6,N,4.3
+ORD-10296,2026-02-21,CUST-0069,36,Chicago,Electronics,Laptop Stand,1,79.23,15,Cash on Delivery,2,FALSE,3.6
+ORD-10991,2026-03-07,CUST-0049,38,New York,Home,Air Purifier,1,259.93,5,Apple Pay,4,false,4.1
+ORD-10603,2026-02-08,CUST-0145,37,phoenix,Electronics,Laptop Stand,1,37.66,5,Debit Card,6,FALSE,5
+ORD-10883,2026-01-26,CUST-0140,35,Phoenix,Books,Python Handbook,1,72.17,0,Cash on Delivery,4,false,3.6
+ORD-10547,2026-04-27,CUST-0589,,Chicago,Electronics,Bluetooth Speaker,1,135.96,15,PayPal,4,N,4.1
+ORD-10980,2026-06-28,CUST-0584,19,Denver,Home,Air Purifier,2,142.73,10,Apple Pay,6,FALSE,4.4
+ORD-10963,2026-03-27,CUST-0273,51,Miami,Electronics,Laptop Stand,2,57.06,5,Credit Card,4,false,5
+ORD-10772,2026-05-04,CUST-0654,53,Miami,Electronics,Laptop Stand,2,88.46,0,Apple Pay,,N,4.4
+ORD-10134,2026-01-06,CUST-0177,51,Miami,Electronics,Wireless Headphones,5,112.62,10,PayPal,2,false,5
+ORD-10104,2026-05-09,CUST-0697,46,Boston,Books,Python Handbook,2,46.29,0,Cash on Delivery,4,N,4.9
+ORD-10391,2026-06-18,CUST-0285,27,New York,Electronics,Bluetooth Speaker,1,58.58,5,Debit Card,3,FALSE,
+ORD-10594,2026-06-23,CUST-0374,18,Miami,Electronics,Bluetooth Speaker,1,59.93,30,PayPal,1,N,3.3
+ORD-10228,2026-02-04,CUST-0210,27,Austin,Home,Coffee Maker,1,161.80,10,Credit Card,5,N,4.5
+ORD-10921,2026-03-19,CUST-0366,35,Boston,Home,Coffee Maker,4,80.34,0,PayPal,4,Y,3.9
+ORD-10131,2026-06-29,CUST-0464,26,Chicago,Clothing,Backpack,3,78.10,10,PayPal,2,FALSE,3.8
+ORD-10222,2026-02-09,CUST-0562,,DENVER,Electronics,Bluetooth Speaker,2,158.39,0,Apple Pay,5,TRUE,5
+ORD-10931,2026-02-25,CUST-0025,40,Seattle,Home,Desk Lamp,1,27.48,25,Credit Card,5,N,3.1
+ORD-10700,03/02/2026,CUST-0400,44,New York,Fitness,Dumbbell Set,1,108.32,5,Apple Pay,4,FALSE,5
+ORD-10427,2026-06-21,CUST-0466,35,Boston,Home,Coffee Maker,1,138.20,10,Credit Card,6,FALSE,3.4
+ORD-10147,2026-01-29,CUST-0148,33,Denver,Fitness,Water Bottle,1,16.00,10,Cash on Delivery,4,false,2.3
+ORD-10662,2026-03-18,CUST-0549,33,Chicago,Electronics,Bluetooth Speaker,3,158.30,15,Cash on Delivery,4,FALSE,
+ORD-10995,2026-06-03,CUST-0167,42,Seattle,Electronics,Wireless Headphones,2,94.75,15,Apple Pay,5,FALSE,3.0
+ORD-10828,2026-05-01,CUST-0406,38,Phoenix,Home,Desk Lamp,1,92.05,5,Credit Card,4,N,3.3
+ORD-10322,2026-01-05,CUST-0155,28,New York,Electronics,Wireless Headphones,1,123.34,10,Cash on Delivery,2,FALSE,4.8
+ORD-10607,2026-05-24,CUST-0306,46,New York,Home,Coffee Maker,1,105.37,0,PayPal,7,No,3.7
+ORD-10928,2026-02-03,CUST-0294,38,Phoenix,Clothing,Winter Jacket,3,194.06,20,Cash on Delivery,1,N,0
+ORD-10438,04/16/2026,CUST-0496,46,Phoenix,Home,Desk Lamp,1,95.94,0,Cash on Delivery,,FALSE,3.6
+ORD-10811,2026-05-28,CUST-0250,46,Chicago,Clothing,Cotton T-Shirt,1,21.67,0,PayPal,6,Yes,4.2
+ORD-10264,2026-05-29,CUST-0130,36,Phoenix,Electronics,Smart Watch,1,155.99,15,Debit Card,4,false,
+ORD-10080,2026-04-21,CUST-0100,40,Seattle,Electronics,Wireless Headphones,1,123.96,0,Apple Pay,3,N,4.3
+ORD-10285,2026-02-03,CUST-0134,22,Miami,Clothing,Running Shoes,3,116.54,0,Credit Card,2,N,5
+ORD-10936,2026-03-23,CUST-0152,46,DENVER,Electronics,Laptop Stand,1,39.61,0,Apple Pay,4,false,2.7
+ORD-10589,2026-02-04,CUST-0639,30,Phoenix,Home,Coffee Maker,2,94.01,0,Apple Pay,5,FALSE,4.4
+ORD-10497,2026-06-05,CUST-0018,64,Phoenix,Books,Data Science Guide,3,82.09,5,Apple Pay,4,false,3.4
+ORD-10585,2026-03-29,CUST-0147,18,NYC,Fitness,Resistance Bands,3,18.78,0,Cash on Delivery,1,Y,3.8
+ORD-10790,2026-04-28,CUST-0269,38,Miami,Home,Desk Lamp,1,86.05,0,Apple Pay,7,N,4.7
+ORD-10536,2026-06-10,CUST-0234,34,New York,Fitness,Water Bottle,1,20.90,0,Apple Pay,2,N,3.0
+ORD-10107,2026-03-06,CUST-0491,51,Boston,Books,Machine Learning Basics,4,73.09,5,PayPal,3,N,3.6
+ORD-10214,2026-01-13,CUST-0542,52,New York,Fitness,Dumbbell Set,1,139.89,0,Credit Card,6,FALSE,4.1
+ORD-10601,2026-06-28,CUST-0333,38,Phoenix,Books,Machine Learning Basics,2,70.66,0,Apple Pay,4,false,5
+ORD-10498,2026-05-20,CUST-0608,26,Phoenix,Books,Machine Learning Basics,2,57.78,10,Debit Card,7,true,3.5
+ORD-10950,2026-02-10,CUST-0382,44,Seattle,Fitness,Dumbbell Set,1,51.23,0,Debit Card,5,false,3.9
+ORD-10274,2026-02-15,CUST-0299,25,Seattle,Electronics,Laptop Stand,1,86.22,0,Debit Card,4,No,3.7
+ORD-10933,2026-03-21,CUST-0141,29,Austin,Clothing,Winter Jacket,1,94.89,0,Cash on Delivery,6,No,2.5
+ORD-10588,2026-03-07,CUST-0475,49,Seattle,Clothing,Backpack,3,69.60,0,PayPal,5,false,4.5
+ORD-10968,2026-06-20,CUST-0521,30,Austin,Home,Coffee Maker,1,197.96,5,Cash on Delivery,5,false,4.7
+ORD-10721,2026-04-09,CUST-0378,42,Seattle, Home ,Coffee Maker,1,204.69,10,Credit Card,2,N,4.5
+ORD-10422,2026-03-03,CUST-0133,35,Miami,Fitness,Yoga Mat,1,77.58,10,Credit Card,3,FALSE,4.2
+ORD-10269,2026-05-28,CUST-0428,,Denver,Books,Data Science Guide,4,86.30,0,Credit Card,5,No,3.3
+ORD-10414,2026-06-25,CUST-0615,42,Denver,Electronics,Laptop Stand,3,77.66,0,Debit Card,4,FALSE,4.3
+ORD-10366,2026-04-02,CUST-0258,47,Denver,Electronics,Wireless Headphones,1,81.55,10,Credit Card,1,Y,3.5
+ORD-10521,2026-01-07,CUST-0470,29,Chicago,Home,Storage Box,1,18.61,0,Cash on Delivery,6,FALSE,3.9
+ORD-10196,2026-03-22,CUST-0123,18,Phoenix,Clothing,Backpack,1,119.07,0,Credit Card,3,No,3.4
+ORD-10851,2026-03-09,CUST-0520,31, Miami ,Fitness,Resistance Bands,1,22.59,5,Debit Card,1,FALSE,3.9
+ORD-10803,2026-03-20,CUST-0189,22,Austin,Fitness,Dumbbell Set,1,193.48,0,PayPal,4,false,
+ORD-10774,2026-05-09,CUST-0199,42,Boston,Electronics,Smart Watch,1,197.37,15,Debit Card,6,N,3.8
+ORD-10015,2026-04-21,CUST-0423,41,New York,Clothing,Winter Jacket,1,131.40,20,Credit Card,5,N,2.5
+ORD-10853,2026-05-05,CUST-0261,55,Miami,Home,Desk Lamp,1,26.70,10,Debit Card,4,false,4.5
+ORD-10441,06/09/2026,CUST-0440,18,Denver,Books,Machine Learning Basics,1,53.83,0,Debit Card,2,FALSE,5
+ORD-10003,2026-01-21,CUST-0058,28,New York,Fitness,Dumbbell Set,3,178.97,5,Debit Card,1,FALSE,4.7
+ORD-10967,2026-01-03,CUST-0217,71,Miami,Fitness,Yoga Mat,2,36.79,0,Credit Card,1,N,4.7
+ORD-10381,2026-02-13,CUST-0341,62,Denver,Electronics,Smart Watch,2,307.13,0,Debit Card,2,No,4.7
+ORD-10726,2026-02-20,CUST-0430,44,Seattle,Home,Desk Lamp,1,76.85,10,Apple Pay,3,N,5
+ORD-10940,2026-05-03,CUST-0504,43,Austin,Electronics,Smart Watch,1,237.66,15,Credit Card,2,No,4.3
+ORD-10465,2026-05-30,CUST-0431,60,Phoenix,Fitness,Dumbbell Set,1,109.57,0,Credit Card,5,false,3.6
+ORD-10439,2026-02-10,CUST-0357,39,Miami,Fitness,Yoga Mat,1,33.52,0,Cash on Delivery,2,No,3.6
+ORD-10961,2026-01-30,CUST-0485,26,Chicago,Home,Storage Box,3,19.28,0,PayPal,1,No,4.6
+ORD-10671,2026-03-10,CUST-0646,60,Boston,Electronics,Bluetooth Speaker,2,58.16,0,Credit Card,4,No,4.0
+ORD-10376,2026-02-13,CUST-0652,38,Seattle,Fitness,Water Bottle,1,17.03,0,Debit Card,3,No,3.7
+ORD-10825,2026-01-10,CUST-0507,31,Seattle,Home,Desk Lamp,1,35.40,15,Debit Card,5,No,
+ORD-10445,2026-01-08,CUST-0628,39,miami,Clothing,Running Shoes,1,158.05,0,Apple Pay,,FALSE,3.6
+ORD-10019,2026-04-18,CUST-0675,44,Seattle,Fitness,Resistance Bands,2,23.27,10,Credit Card,5,N,4.8
+ORD-10277,2026-05-17,CUST-0347,38,Miami,Home,Air Purifier,1,282.29,5,Credit Card,3,false,4.1
+ORD-10508,2026-06-30,CUST-0174,35,Chicago,Electronics,Smart Watch,2,364.15,0,Cash on Delivery,3,FALSE,4.3
+ORD-10136,2026-03-30,CUST-0547,46,Denver,Home,Coffee Maker,3,144.41,5,Credit Card,5,FALSE,3.7
+ORD-10055,2026-05-26,CUST-0047,27,Phoenix,Home,Storage Box,1,44.68,0,Debit Card,4,FALSE,3.8
+ORD-10786,2026-06-07,CUST-0466,56,Phoenix,Clothing,Backpack,1,37.88,15,Cash on Delivery,4,FALSE,
+ORD-10757,05/17/2026,CUST-0683,53,phoenix,Clothing,Cotton T-Shirt,1,40.77,5,Credit Card,5,false,3.5
+ORD-10039,2026-03-14,CUST-0391,28,Boston,Electronics,Wireless Headphones,2,221.37,10,Apple Pay,2,false,2.9
+ORD-10710,2026-01-21,CUST-0452,45, Seattle ,Electronics,Bluetooth Speaker,1,$123.91,15,Apple Pay,5,false,2.7
+ORD-10295,2026-05-18,CUST-0171,33,Miami,Home,Desk Lamp,1,58.57,20,Cash on Delivery,1,FALSE,3.6
+ORD-10984,2026-06-03,CUST-0668,33,Chicago,Fitness,Resistance Bands,1,44.69,5,Debit Card,4,TRUE,3.9
+ORD-10139,2026-05-31,CUST-0131,55,Austin,Books,Productivity Journal,1,20.34,0,Debit Card,7,FALSE,5
+ORD-10312,2026-04-11,CUST-0583,41,,Fitness,Yoga Mat,1,74.68,0,Debit Card,3,FALSE,4.9
+ORD-10516,2026-02-22,CUST-0397,37,Austin,Electronics,Smart Watch,1,324.52,0,Debit Card,5,No,4.0
+ORD-10639,2026-04-25,CUST-0453,,Boston,Home,Coffee Maker,1,$76.06,0,Cash on Delivery,4,false,3.2
+ORD-10174,2026-05-06,CUST-0224,34,New York,Clothing,Cotton T-Shirt,2,33.71,0,Cash on Delivery,6,FALSE,2.0
+ORD-10321,2026-04-10,CUST-0311,48,Denver,Electronics,Bluetooth Speaker,4,155.63,10,Debit Card,4,false,2.7
+ORD-10630,2026-04-10,CUST-0231,18,Austin,Electronics,Smart Watch,1,298.30,15,PayPal,4,FALSE,3.3
+ORD-10344,2026-01-17,CUST-0615,29,Miami,Electronics,Bluetooth Speaker,2,52.54,5,Cash on Delivery,5,No,3.1
+ORD-10036,02/11/2026,CUST-0424,25,Phoenix,Home,Desk Lamp,1,76.03,0,Credit Card,5,false,4.3
+ORD-10388,2026-04-29,CUST-0608,43,New York,Books,Python Handbook,3,61.52,0,Debit Card,5,No,3.7
+ORD-10244,2026-03-25,CUST-0411,40,Miami,Fitness,Dumbbell Set,1,53.54,5,Cash on Delivery,2,false,3.7
+ORD-10951,2026-04-19,CUST-0323,38,Austin, Books ,Data Science Guide,3,51.44,0,Debit Card,3,FALSE,3.3
+ORD-10371,2026-04-12,CUST-0465,52,Boston,Electronics,Bluetooth Speaker,1,104.90,5,PayPal,3,FALSE,3.6
+ORD-10572,2026-01-17,CUST-0148,41,Boston,Electronics,Bluetooth Speaker,4,77.65,0,Cash on Delivery,4,false,5
+ORD-10213,02/18/2026,CUST-0674,50,New York,Fitness,Water Bottle,1,25.43,5,Apple Pay,3,false,3.7
+ORD-10690,2026-01-11,CUST-0063,55,Phoenix,Clothing,Backpack,1,38.70,5,PayPal,,No,3.9
+ORD-10702,2026-03-16,CUST-0240,39,Phoenix,Clothing,Cotton T-Shirt,2,16.37,0,PayPal,3,N,5
+ORD-10029,2026-01-22,CUST-0361,36,Denver,Home,Air Purifier,1,174.35,5,Apple Pay,4,FALSE,4.9
+ORD-10809,2026-03-28,CUST-0527,55,Austin,Home,Desk Lamp,3,59.91,15,Debit Card,3,Yes,2.0
+ORD-10306,2026-01-13,CUST-0295,,New York,Electronics,Smart Watch,1,244.80,0,Apple Pay,6,FALSE,2.6
+ORD-10412,01/04/2026,CUST-0088,21,Chicago,Electronics,Smart Watch,1,231.03,0,Debit Card,2,FALSE,4.3
+ORD-10845,2026-02-18,CUST-0554,31,Boston,Electronics,Smart Watch,2,171.54,10,Credit Card,7,false,4.9
+ORD-10035,2026-02-28,CUST-0419,38,Austin,Electronics,Wireless Headphones,4,221.11,10,PayPal,11,FALSE,2.6
+ORD-10519,2026-01-04,CUST-0548,32,Chicago,Fitness,Water Bottle,1,15.48,5,PayPal,4,FALSE,3.9
+ORD-10425,2026-03-17,CUST-0635,38,Denver,Home,Air Purifier,1,147.82,0,Debit Card,5,false,4.2
+ORD-10078,2026-04-29,CUST-0394,18,Boston,Home,Coffee Maker,1,162.13,0,Cash on Delivery,6,FALSE,3.7
+ORD-10209,2026-05-14,CUST-0016,36,New York,Electronics,Wireless Headphones,2,114.44,5,Debit Card,8,TRUE,3.0
+ORD-10224,2026-05-11,CUST-0364,37,Phoenix,Electronics,Laptop Stand,4,$31.37,0,PayPal,7,FALSE,3.3
+ORD-10677,2026-06-15,CUST-0643,36,new york,Electronics,Smart Watch,1,188.10,25,Apple Pay,1,N,4.2
+ORD-10939,2026-03-25,CUST-0248,38,Chicago,Fitness,Yoga Mat,1,45.41,25,Cash on Delivery,4,No,3.4
+ORD-10461,2026-01-30,CUST-0674,53,Boston,Fitness,Resistance Bands,1,15.36,20,Cash on Delivery,3,false,4.0
+ORD-10505,2026-03-03,CUST-0572,18,Seattle,Home,Desk Lamp,1,52.30,5,Apple Pay,3,No,4.2
+ORD-10132,2026-02-04,CUST-0221,41,Miami,Electronics,Smart Watch,2,286.87,0,PayPal,6,No,3.1
+ORD-10155,2026-06-24,CUST-0698,47,Denver,Books,Data Science Guide,3,74.27,0,Apple Pay,5,No,5
+ORD-10641,2026-04-10,CUST-0391,28,Denver,Home,Desk Lamp,1,50.96,0,PayPal,2,No,4.5
+ORD-10793,2026-06-28,CUST-0486,18,Boston,Books,Machine Learning Basics,1,78.21,0,Debit Card,2,N,3.8
+ORD-10189,2026-03-31,CUST-0385,30,New York,Books,Productivity Journal,1,29.57,15,Debit Card,4,No,3.7
+ORD-10159,2026-02-03,CUST-0157,26,chicago,Electronics,Smart Watch,1,134.92,5,Debit Card,6,false,4.7
+ORD-10867,2026-04-14,CUST-0420,28,Chicago,Home,Desk Lamp,4,60.17,5,Credit Card,3,false,3.5
+ORD-10881,2026-06-29,CUST-0438,32,Chicago,Electronics,Bluetooth Speaker,2,118.95,0,Credit Card,3,N,5
+ORD-10292,2026-02-21,CUST-0182,25,Chicago,Books,Productivity Journal,1,24.46,5,Cash on Delivery,5,No,
+ORD-10403,2026-06-29,CUST-0228,47,Denver,BOOKS,Python Handbook,2,59.56,0,PayPal,6,N,3.0
+ORD-10004,2026-04-13,CUST-0371,55,Boston,Clothing,Cotton T-Shirt,1,22.17,25,Debit Card,6,false,3.4
+ORD-10031,2026-03-12,CUST-0591,40,Denver,Electronics,Smart Watch,1,143.72,0,Credit Card,7,No,3.4
+ORD-10987,2026-01-02,CUST-0315,50,Miami,Home,Air Purifier,1,$227.37,0,Apple Pay,6,N,3.5
+ORD-10227,2026-02-17,CUST-0237,27,Denver,Fitness,Yoga Mat,1,71.66,10,Credit Card,5,N,2.4
+ORD-10565,2026-06-10,CUST-0049,34,Boston,Electronics,Laptop Stand,2,52.64,20,PayPal,4,false,4.5
+ORD-10207,06/13/2026,CUST-0320,41,,Electronics,Wireless Headphones,1,155.97,10,Apple Pay,3,false,4.1
+ORD-10072,2026-01-08,CUST-0543,47,Miami,Books,Data Science Guide,1,71.45,15,PayPal,6,Y,4.6
+ORD-10638,2026-02-22,CUST-0245,18,Phoenix,Books,Productivity Journal,1,14.37,0,PayPal,3,No,2.6
+ORD-10624,2026-06-29,CUST-0085,46,Miami,Home,Storage Box,1,41.52,10,Debit Card,6,No,3.0
+ORD-10583,2026-01-30,CUST-0569,57,Boston,Electronics,Wireless Headphones,1,213.50,0,Apple Pay,3,No,4.0
+ORD-10447,2026-01-22,CUST-0320,,Seattle,Electronics,Bluetooth Speaker,1,155.98,0,Apple Pay,2,FALSE,3.0
+ORD-10332,2026-04-17,CUST-0397,54,Austin,Electronics,Wireless Headphones,1,131.65,5,Debit Card,5,false,2.9
+ORD-10454,2026-04-02,CUST-0272,54,Seattle,Clothing,Winter Jacket,1,120.54,10,PayPal,3,N,3.3
+ORD-10059,06/24/2026,CUST-0661,41,Phoenix,Books,Productivity Journal,3,25.85,10,Credit Card,2,No,3.1
+ORD-10978,2026-03-25,CUST-0221,51,Phoenix,Electronics,Smart Watch,2,232.00,10,Apple Pay,,FALSE,3.4
+ORD-10130,03/01/2026,CUST-0096,56,Boston,Clothing,Running Shoes,1,135.31,10,Credit Card,4,TRUE,2.8
+ORD-10351,2026-06-19,CUST-0549,57,Austin,Electronics,Bluetooth Speaker,1,112.77,15,PayPal,3,N,3.6
+ORD-10787,2026-04-08,CUST-0500,34,New York,Fitness,Resistance Bands,1,44.22,5,PayPal,9,N,3.7
+ORD-10276,2026-06-08,CUST-0353,23,Austin,Electronics,Smart Watch,3,321.19,0,Debit Card,1,FALSE,4.9
+ORD-10337,06/12/2026,CUST-0613,68,Phoenix,Home,Desk Lamp,1,82.72,0,PayPal,3,FALSE,4.0
+ORD-10087,2026-01-10,CUST-0198,40,New York,Clothing,Winter Jacket,5,146.49,5,Credit Card,8,FALSE,3.0
+ORD-10329,2026-04-07,CUST-0271,54,Boston,Electronics,Smart Watch,1,195.86,0,Cash on Delivery,1,false,3.6
+ORD-10340,2026-06-22,CUST-0197,53,,Fitness,Water Bottle,1,38.25,0,Credit Card,2,FALSE,3.1
+ORD-10495,2026-02-10,CUST-0025,25,Seattle,Home,Air Purifier,2,172.06,10,Debit Card,,FALSE,
+ORD-10689,2026-01-07,CUST-0375,55,Denver,Home,Coffee Maker,1,67.31,10,PayPal,6,No,3.4
+ORD-10010,2026-01-13,CUST-0293,30,Boston,Home,Desk Lamp,2,64.54,0,Apple Pay,5,false,4.0
+ORD-10623,2026-02-23,CUST-0512,31,Denver,Electronics,Wireless Headphones,1,210.93,0,PayPal,4,No,5
+ORD-10956,2026-02-13,CUST-0093,43,Boston,Books,Productivity Journal,1,17.62,20,Debit Card,3,Yes,3.8
+ORD-10849,02/23/2026,CUST-0094,41,Chicago,Electronics,Bluetooth Speaker,1,170.82,0,Apple Pay,4,No,5
+ORD-10606,2026-03-22,CUST-0649,45,Denver,Fitness,Yoga Mat,1,23.83,10,Credit Card,4,N,4.8
+ORD-10996,2026-01-29,CUST-0059,,Austin,Electronics,Wireless Headphones,1,147.56,0,Cash on Delivery,4,false,3.1
+ORD-10912,2026-06-25,CUST-0154,52,New York,Electronics,Bluetooth Speaker,1,99.84,20,Credit Card,4,FALSE,4.1
+ORD-10676,2026-02-06,CUST-0449,34,Phoenix,Electronics,Bluetooth Speaker,1,63.79,15,Debit Card,4,N,4.1
+ORD-10827,2026-02-13,CUST-0090,33,Denver,Clothing,Winter Jacket,1,196.85,15,Cash on Delivery,5,false,5.0
+ORD-10305,2026-04-26,CUST-0474,42,austin,Books,Machine Learning Basics,1,73.90,0,Debit Card,3,No,2.8
+ORD-10782,2026-03-17,CUST-0200,18,Denver,ELECTRONICS,Wireless Headphones,1,144.23,0,PayPal,4,Y,3.1
+ORD-10142,2026-03-08,CUST-0104,23,New York,Electronics,Bluetooth Speaker,4,49.39,0,PayPal,3,No,4.0
+ORD-10301,2026-03-22,CUST-0285,43,Denver,Electronics,Wireless Headphones,1,178.34,5,Debit Card,4,N,3.5
+ORD-10286,2026-01-20,CUST-0190,42,chicago,Home,Desk Lamp,1,60.32,5,PayPal,2,N,5
+ORD-10529,2026-06-25,CUST-0212,54,Austin,Electronics,Laptop Stand,1,48.70,10,Cash on Delivery,6,No,3.1
+ORD-10180,2026-03-16,CUST-0324,35,Seattle,Fitness,Yoga Mat,2,33.29,0,Apple Pay,1,FALSE,4.9
+ORD-10234,2026-03-26,CUST-0564,24,Austin,Clothing,Cotton T-Shirt,3,16.67,5,Credit Card,5,false,3.5
+ORD-10194,2026-04-27,CUST-0577,41,Denver,Electronics,Smart Watch,3,284.22,0,Apple Pay,3,false,4.3
+ORD-10953,2026-04-30,CUST-0505,30,Denver,Fitness,Dumbbell Set,1,$68.03,10,Credit Card,4,false,4.4
+ORD-10895,2026-02-24,CUST-0115,40,Chicago,Electronics,Bluetooth Speaker,3,119.55,10,Debit Card,6,FALSE,4.1
+ORD-10067,2026-05-21,CUST-0630,40,Phoenix,Electronics,Smart Watch,4,293.40,5,PayPal,4,No,3.5
+ORD-10001,2026-03-12,CUST-0164,44,Seattle,Fitness,Yoga Mat,1,26.51,0,Apple Pay,4,No,
+ORD-10706,2026-04-17,CUST-0292,65,Seattle,Fitness,Water Bottle,4,12.82,5,Credit Card,1,No,3.6
+ORD-10258,2026-06-15,CUST-0681,18,Denver,Fitness,Resistance Bands,1,15.04,15,Apple Pay,3,No,3.1
+ORD-10897,2026-05-10,CUST-0525,40,Phoenix,Clothing,Running Shoes,1,124.81,5,Apple Pay,4,N,2.1
+ORD-10847,2026-01-13,CUST-0221,39,Austin,Electronics,Bluetooth Speaker,1,153.11,10,Debit Card,4,No,4.8
+ORD-10023,2026-05-19,CUST-0500,63,Boston,Home,Storage Box,1,14.30,15,Debit Card,2,N,5
+ORD-10187,01/22/2026,CUST-0112,48,Austin,Fitness,Dumbbell Set,1,139.98,5,Credit Card,3,N,4.2
+ORD-10958,2026-06-15,CUST-0006,23,Seattle,Electronics,Bluetooth Speaker,1,139.40,10,Credit Card,5,true,3.5
+ORD-10245,2026-05-21,CUST-0334,54,Miami,Home,Air Purifier,1,190.30,0,Cash on Delivery,5,false,5
+ORD-10140,2026-05-26,CUST-0458,54,Phoenix,Books,Productivity Journal,1,26.65,20,Credit Card,4,FALSE,4.2
+ORD-10048,2026-01-09,CUST-0658,64,Miami,Clothing,Cotton T-Shirt,2,22.39,5,Cash on Delivery,4,N,2.7
+ORD-10145,2026-05-19,CUST-0124,56,Phoenix, Electronics ,Bluetooth Speaker,1,144.90,0,Apple Pay,6,N,4.1
+ORD-10668,06/01/2026,CUST-0265,53,Chicago,clothing,Running Shoes,1,118.32,30,Apple Pay,4,N,3.5
+ORD-10347,2026-05-04,CUST-0059,18,Miami,Electronics,Laptop Stand,2,$53.46,0,Debit Card,4,N,3.8
+ORD-10548,2026-02-18,CUST-0239,25,Austin,Clothing,Winter Jacket,2,114.04,0,Debit Card,4,TRUE,2.2
+ORD-10739,2026-03-31,CUST-0587,40,chicago,Home,Coffee Maker,2,176.86,10,Cash on Delivery,6,No,3.1
+ORD-10230,2026-01-11,CUST-0093,50,Denver,Home,Coffee Maker,1,146.74,10,Cash on Delivery,2,true,3.2
+ORD-10164,2026-05-04,CUST-0680,49,Seattle,Clothing,Winter Jacket,3,98.20,5,Apple Pay,6,TRUE,3.4
+ORD-10873,2026-06-20,CUST-0049,38,,Fitness,Resistance Bands,2,21.55,0,Credit Card,5,No,3.1
+ORD-10637,2026-06-25,CUST-0226,37,Seattle,Electronics,Wireless Headphones,1,85.79,10,Debit Card,5,FALSE,4.1
+ORD-10243,2026-06-21,CUST-0402,45,New York,Home,Air Purifier,2,105.49,20,Debit Card,4,FALSE,3.1
+ORD-10485,2026-04-19,CUST-0489,51,New York,Clothing,Backpack,1,72.82,5,Debit Card,4,FALSE,3.7
+ORD-10450,2026-05-13,CUST-0275,42,Chicago,Electronics,Laptop Stand,1,68.59,10,Apple Pay,5,N,4.0
+ORD-10170,2026-06-25,CUST-0433,35,Miami,Electronics,Bluetooth Speaker,1,133.13,30,Credit Card,3,FALSE,5.0
+ORD-10265,2026-05-14,CUST-0476,35,Denver,Electronics,Bluetooth Speaker,1,72.50,0,Debit Card,3,N,
+ORD-10192,2026-02-26,CUST-0200,49,Denver,Electronics,Bluetooth Speaker,1,124.26,10,Credit Card,6,FALSE,3.0
+ORD-10669,2026-03-29,CUST-0342,36,Denver,Clothing,Cotton T-Shirt,2,48.36,30,PayPal,3,FALSE,4.8
+ORD-10608,2026-01-07,CUST-0292,18,Phoenix,Electronics,Bluetooth Speaker,1,129.16,5,Debit Card,2,false,4.6
+ORD-10633,2026-05-01,CUST-0531,19,Denver,Fitness,Resistance Bands,1,34.20,30,Apple Pay,2,TRUE,3.2
+ORD-10386,2026-01-25,CUST-0371,23,Phoenix,Books,Productivity Journal,1,29.80,10,Cash on Delivery,1,No,5.0
+ORD-10822,2026-01-15,CUST-0378,,Chicago,Clothing,Winter Jacket,1,149.15,10,Cash on Delivery,6,No,5
+ORD-10405,2026-04-04,CUST-0198,24,Miami,Electronics,Laptop Stand,1,32.14,10,Apple Pay,3,N,2.9
+ORD-10797,2026-01-08,CUST-0173,44,New York,Electronics,Bluetooth Speaker,2,123.01,20,Credit Card,5,N,4.1
+ORD-10246,2026-02-15,CUST-0677,26,Miami,Electronics,Laptop Stand,1,$50.97,10,Debit Card,4,N,2.9
+ORD-10330,2026-04-23,CUST-0122,51,Phoenix,Home,Coffee Maker,2,220.13,10,Cash on Delivery,6,FALSE,4.3
+ORD-10780,03/06/2026,CUST-0581,51,Seattle,Books,Productivity Journal,1,16.78,0,Debit Card,4,N,4.2
+ORD-10983,2026-02-25,CUST-0336,22,Miami,BOOKS,Data Science Guide,1,68.17,5,Debit Card,6,No,3.7
+ORD-10798,2026-03-01,CUST-0052,18,New York,Home,Storage Box,1,$46.04,0,Credit Card,1,false,3.2
+ORD-10041,2026-06-22,CUST-0048,43,Denver,Fitness,Dumbbell Set,3,106.00,0,PayPal,4,No,2.8
+ORD-10266,2026-01-29,CUST-0551,54,Chicago,Electronics,Smart Watch,2,314.02,25,Debit Card,4,No,4.5
+ORD-10297,2026-04-20,CUST-0219,31,Boston,Books,Productivity Journal,1,30.71,10,Apple Pay,3,false,5
+ORD-10840,2026-04-16,CUST-0623,18,Denver,Home,Storage Box,2,21.18,30,Debit Card,6,N,5
+ORD-10580,2026-05-18,CUST-0212,37,Miami,Home,Storage Box,1,42.54,20,Cash on Delivery,2,false,
+ORD-10216,2026-06-18,CUST-0369,72,Miami,Fitness,Dumbbell Set,1,198.77,5,Apple Pay,4,FALSE,3.1
+ORD-10137,2026-05-28,CUST-0556,20,Miami,Books,Data Science Guide,2,82.84,0,PayPal,6,false,
+ORD-10699,2026-05-31,CUST-0044,33,Seattle,Home,Desk Lamp,1,98.77,0,PayPal,5,false,3.5
+ORD-10218,2026-04-04,CUST-0039,32,Seattle,Electronics,Bluetooth Speaker,3,73.98,0,Cash on Delivery,5,FALSE,3.1
+ORD-10491,2026-01-01,CUST-0613,26,Seattle,Clothing,Winter Jacket,1,162.42,10,PayPal,4,false,3.8
+ORD-10716,2026-05-20,CUST-0413,18,Chicago,Clothing,Winter Jacket,2,133.14,0,Apple Pay,8,No,3.7
+ORD-10619,2026-05-20,CUST-0089,34,Boston,Home,Coffee Maker,1,170.96,0,Cash on Delivery,3,false,4.0
+ORD-10724,2026-05-04,CUST-0379,64,Seattle,Electronics,Bluetooth Speaker,1,171.30,5,PayPal,1,false,5
+ORD-10707,2026-06-19,CUST-0016,42,Miami,Clothing,Backpack,1,48.39,10,Cash on Delivery,3,N,3.7
+ORD-10148,2026-01-10,CUST-0308,,Miami,Fitness,Water Bottle,1,35.73,10,Apple Pay,4,Y,2.8
+ORD-10195,2026-04-28,CUST-0078,41,Seattle,Books,Machine Learning Basics,2,83.10,20,Cash on Delivery,3,FALSE,4.2
+ORD-10223,2026-06-27,CUST-0300,34,Denver,Fitness,Resistance Bands,2,10.64,10,Apple Pay,,No,3.8
+ORD-10248,2026-06-30,CUST-0428,41,Boston,Clothing,Running Shoes,1,176.44,0,Debit Card,1,FALSE,5
+ORD-10501,2026-04-13,CUST-0139,27,Austin,Home,Coffee Maker,1,78.99,30,Debit Card,4,FALSE,2.5
+ORD-10443,2026-06-24,CUST-0292,51,new york,Fitness,Water Bottle,2,20.58,0,Debit Card,5,false,5
+ORD-10369,2026-06-15,CUST-0072,64,Seattle,Fitness,Water Bottle,2,32.26,0,Debit Card,4,false,3.3
+ORD-10618,2026-03-10,CUST-0091,39,Chicago,Books,Data Science Guide,1,51.32,20,Cash on Delivery,3,FALSE,4.1
+ORD-10027,2026-05-25,CUST-0477,52,New York,Clothing,Running Shoes,2,100.66,5,Apple Pay,3,false,4.8
+ORD-10168,2026-03-28,CUST-0593,28,phoenix,Clothing,Winter Jacket,1,149.46,20,Debit Card,6,N,2.8
+ORD-10813,2026-06-03,CUST-0635,41,AUSTIN,Fitness,Resistance Bands,1,33.89,15,Apple Pay,5,No,3.9
+ORD-10578,2026-06-18,CUST-0085,29,Boston,Electronics,Laptop Stand,2,78.70,0,Apple Pay,3,false,3.8
+ORD-10103,2026-03-11,CUST-0394,48,SEATTLE,Clothing,Backpack,1,41.99,20,Debit Card,6,TRUE,2.8
+ORD-10658,2026-04-15,CUST-0675,24,Seattle,BOOKS,Productivity Journal,1,27.53,25,Apple Pay,5,false,2.4
+ORD-10007,2026-04-03,CUST-0553,50,New York,Home,Desk Lamp,3,86.37,0,Debit Card,8,N,4.3
+ORD-10251,2026-03-04,CUST-0297,37,Miami,Electronics,Wireless Headphones,1,205.09,25,Debit Card,6,FALSE,
+ORD-10875,2026-01-05,CUST-0403,33,Miami,Fitness,Water Bottle,2,26.33,0,Apple Pay,7,Yes,2.5
+ORD-10556,2026-02-11,CUST-0191,61,Boston,Fitness,Resistance Bands,1,10.41,5,PayPal,3,FALSE,4.7
+ORD-10091,2026-05-27,CUST-0004,18,Phoenix,Clothing,Winter Jacket,1,$106.97,15,Debit Card,2,FALSE,4.6
+ORD-10749,2026-05-20,CUST-0049,42,Miami,Home,Desk Lamp,1,31.31,10,PayPal,4,No,4.3
+ORD-10486,2026-02-08,CUST-0293,47,Denver,Books,Python Handbook,3,58.68,0,PayPal,3,false,3.5
+ORD-10490,2026-02-18,CUST-0204,37,Austin,Electronics,Bluetooth Speaker,2,131.56,20,Credit Card,4,Y,3.3
+ORD-10994,03/02/2026,CUST-0044,30,Denver,Electronics,Smart Watch,1,241.73,0,Cash on Delivery,7,false,3.1
+ORD-10869,2026-05-28,CUST-0456,49,,Books,Machine Learning Basics,2,39.89,5,PayPal,3,No,4.9
+ORD-10249,2026-02-04,CUST-0364,43,Boston,Electronics,Smart Watch,1,304.07,0,Debit Card,6,false,3.1
+ORD-10191,2026-02-05,CUST-0615,41,Miami,Fitness,Water Bottle,3,29.80,10,Apple Pay,2,false,4.6
+ORD-10791,2026-04-18,CUST-0323,58,Chicago,Electronics,Smart Watch,1,383.23,5,Debit Card,7,Yes,2.9
+ORD-10051,2026-04-13,CUST-0441,42,Miami,Electronics,Laptop Stand,1,31.91,10,Apple Pay,1,N,4.8
+ORD-10480,2026-01-28,CUST-0482,49,Boston,Fitness,Dumbbell Set,1,115.57,5,PayPal,5,FALSE,3.6
+ORD-10704,2026-06-09,CUST-0302,33,Phoenix,Books,Productivity Journal,1,21.89,15,Credit Card,4,No,3.1
+ORD-10911,2026-05-29,CUST-0042,60,Miami,Electronics,Laptop Stand,2,85.48,10,Credit Card,1,Y,3.7
+ORD-10008,2026-06-21,CUST-0220,49,seattle,Books,Productivity Journal,2,23.20,5,Cash on Delivery,5,false,
+ORD-10561,2026-03-25,CUST-0391,33,New York,Electronics,Bluetooth Speaker,1,55.42,0,PayPal,6,No,4.5
+ORD-10406,2026-05-20,CUST-0645,37,Austin,Clothing,Running Shoes,1,95.18,5,Credit Card,7,false,3.4
+ORD-10856,2026-04-12,CUST-0358,26,Denver,Fitness,Resistance Bands,1,33.03,0,Cash on Delivery,5,false,3.9
+ORD-10573,2026-01-02,CUST-0340,50,Austin,Clothing,Cotton T-Shirt,4,16.80,10,Credit Card,2,No,3.5
+ORD-10687,2026-06-20,CUST-0362,35,Seattle, Books ,Python Handbook,2,72.14,10,PayPal,5,N,4.2
+ORD-10643,2026-03-15,CUST-0252,37,New York,Electronics,Smart Watch,1,383.34,20,Credit Card,4,N,5
+ORD-10871,06/05/2026,CUST-0620,49,Boston,Electronics,Smart Watch,2,357.68,0,Debit Card,3,No,4.3
+ORD-10952,02/12/2026,CUST-0606,47,Denver,Electronics,Smart Watch,2,145.95,10,Apple Pay,5,false,3.5
+ORD-10622,2026-02-09,CUST-0025,25,New York,Electronics,Laptop Stand,2,82.29,0,Credit Card,3,Y,3.6
+ORD-10731,2026-05-14,CUST-0300,47,Boston,Home,Desk Lamp,1,71.48,5,Apple Pay,5,false,4.3
+ORD-10331,2026-01-31,CUST-0561,38,Austin,Clothing,Running Shoes,1,93.75,5,PayPal,5,No,4.4
+ORD-10200,2026-05-05,CUST-0422,35,Denver,Home,Storage Box,1,32.80,10,Credit Card,4,No,3.9
+ORD-10945,2026-05-25,CUST-0518,44,Austin,Fitness,Dumbbell Set,2,$57.92,15,Cash on Delivery,4,No,3.2
+ORD-10568,2026-06-03,CUST-0454,48,Austin,Electronics,Wireless Headphones,3,191.74,15,Credit Card,2,N,3.8
+ORD-10855,2026-01-05,CUST-0509,18,Chicago,Electronics,Laptop Stand,1,78.80,5,PayPal,1,true,2.4
+ORD-10398,2026-04-06,CUST-0475,19,Denver,Home,Air Purifier,4,159.97,10,Cash on Delivery,9,No,4.5
+ORD-10966,06/23/2026,CUST-0487,26,Miami,Clothing,Winter Jacket,3,207.35,5,Debit Card,4,false,5
+ORD-10440,2026-05-07,CUST-0434,60,Denver,Fitness,Water Bottle,1,37.55,20,Cash on Delivery,3,false,4.6
+ORD-10220,2026-02-26,CUST-0575,41,Boston,Clothing,Running Shoes,1,153.36,0,Cash on Delivery,2,N,3.0
+ORD-10595,2026-05-14,CUST-0588,35,Miami,Electronics,Bluetooth Speaker,3,42.28,0,Credit Card,6,No,4.8
+ORD-10415,2026-06-20,CUST-0069,32,New York,Fitness,Resistance Bands,2,31.87,0,Credit Card,5,false,3.5
+ORD-10981,2026-05-13,CUST-0139,28, Phoenix ,Clothing,Winter Jacket,1,238.64,5,Credit Card,5,N,4.4
+ORD-10308,2026-01-19,CUST-0267,,Chicago,Books,Machine Learning Basics,1,35.35,0,Debit Card,5,N,5
+ORD-10762,2026-03-08,CUST-0678,36,Chicago,Clothing,Winter Jacket,1,104.73,30,Cash on Delivery,7,FALSE,3.6
+ORD-10446,2026-02-05,CUST-0232,27,Boston,Electronics,Smart Watch,1,161.37,0,Credit Card,5,false,2.7
+ORD-10965,2026-01-13,CUST-0263,53,Denver,Electronics,Laptop Stand,1,79.17,10,Apple Pay,4,false,3.4
+ORD-10545,2026-02-20,CUST-0552,28,Phoenix,Home,Storage Box,2,38.05,0,Apple Pay,4,FALSE,3.9
+ORD-10590,2026-03-28,CUST-0155,50,Seattle,Electronics,Smart Watch,1,171.31,5,Apple Pay,2,N,4.5
+ORD-10653,2026-04-13,CUST-0406,48, Chicago ,Home,Coffee Maker,1,115.31,0,Cash on Delivery,5,false,4.7
+ORD-10538,2026-05-19,CUST-0337,50,Phoenix,HOME,Desk Lamp,1,68.87,0,Cash on Delivery,5,Y,1.9
+ORD-10659,04/26/2026,CUST-0285,21,Chicago,Books,Machine Learning Basics,1,50.63,25,Debit Card,3,false,4.4
+ORD-10777,2026-06-09,CUST-0286,33,New York,Clothing,Cotton T-Shirt,3,26.25,0,PayPal,4,N,4.2
+ORD-10082,05/25/2026,CUST-0152,36,Chicago,Home,Coffee Maker,1,197.68,0,Debit Card,5,false,4.9
+ORD-10753,2026-03-23,CUST-0618,49,Boston,Home,Desk Lamp,2,27.17,10,Cash on Delivery,1,false,4.3
+ORD-10587,2026-01-06,CUST-0294,20,Phoenix,Fitness,Yoga Mat,2,73.56,25,Debit Card,3,N,3.6
+ORD-10955,2026-05-15,CUST-0383,,Austin,Fitness,Dumbbell Set,1,173.43,5,Credit Card,6,FALSE,3.8
+ORD-10472,06/07/2026,CUST-0079,42,Chicago,Electronics,Wireless Headphones,5,141.51,0,Credit Card,5,No,4.5
+ORD-10741,2026-01-15,CUST-0420,34,New York,Electronics,Smart Watch,1,182.01,0,Apple Pay,2,false,4.6
+ORD-10025,2026-03-13,CUST-0578,50,New York,home,Coffee Maker,2,200.43,0,Debit Card,5,No,4.0
+ORD-10894,2026-02-01,CUST-0542,38,Austin,Electronics,Bluetooth Speaker,1,132.70,5,Cash on Delivery,5,No,4.0
+ORD-10598,2026-06-06,CUST-0620,, New York ,Books,Python Handbook,1,64.21,0,Debit Card,1,false,4.6
+ORD-10479,2026-03-08,CUST-0554,41,Phoenix,Electronics,Bluetooth Speaker,3,56.81,10,Credit Card,6,TRUE,
+ORD-10712,2026-01-18,CUST-0695,59,Miami,Home,Storage Box,4,$19.34,5,Credit Card,5,N,5
+ORD-10328,2026-01-16,CUST-0359,18,Phoenix,Books,Python Handbook,2,41.99,5,PayPal,4,N,4.1
+ORD-10944,2026-03-31,CUST-0228,30,Seattle,Electronics,Smart Watch,1,294.44,30,PayPal,5,false,3.8
+ORD-10697,2026-05-22,CUST-0271,44,Miami,Electronics,Laptop Stand,2,58.57,0,PayPal,5,true,3.1
+ORD-10100,2026-06-21,CUST-0013,41,Seattle,Clothing,Running Shoes,1,$59.77,0,Credit Card,4,false,4.4
+ORD-10219,2026-03-27,CUST-0052,29,Chicago,Home,Desk Lamp,1,85.29,5,Apple Pay,7,N,2.7
+ORD-10916,2026-03-15,CUST-0206,40,Chicago,Home,Desk Lamp,2,90.92,0,Debit Card,4,Y,2.9
+ORD-10764,2026-04-20,CUST-0560,41,Boston,Electronics,Wireless Headphones,1,84.37,0,Cash on Delivery,4,No,5.0
+ORD-10750,2026-05-06,CUST-0342,41,Austin,Home,Storage Box,1,41.64,0,Debit Card,4,No,5.0
+ORD-10271,2026-05-27,CUST-0083,41,Phoenix,Electronics,Laptop Stand,2,26.56,5,Cash on Delivery,5,N,
+ORD-10385,2026-06-29,CUST-0290,49,Austin,Clothing,Winter Jacket,2,235.94,15,Debit Card,6,FALSE,2.9
+ORD-10727,2026-03-02,CUST-0575,53,New York,Books,Python Handbook,2,51.37,0,Credit Card,7,false,3.9
+ORD-10058,2026-01-20,CUST-0476,54,Austin,Home,Air Purifier,1,112.95,5,Cash on Delivery,7,false,3.1
+ORD-10272,2026-05-12,CUST-0595,51,Miami,Clothing,Running Shoes,4,139.96,20,Debit Card,3,false,3.4
+ORD-10581,2026-01-12,CUST-0697,47,AUSTIN,Fitness,Yoga Mat,3,30.57,10,Cash on Delivery,4,false,4.0
+ORD-10453,2026-04-26,CUST-0152,43,Miami,Books,Machine Learning Basics,1,51.99,5,Apple Pay,3,No,3.6
+ORD-10315,2026-03-16,CUST-0364,36,Boston,Clothing,Running Shoes,1,68.50,15,PayPal,3,FALSE,5
+ORD-10335,2026-01-30,CUST-0124,56,Chicago,Home,Desk Lamp,4,64.63,0,Credit Card,5,false,5
+ORD-10605,2026-03-05,CUST-0256,59,Miami,Home,Coffee Maker,1,114.45,0,Apple Pay,5,N,3.5
+ORD-10252,2026-05-25,CUST-0115,30,Chicago,Electronics,Bluetooth Speaker,1,127.10,10,Cash on Delivery,5,No,3.6
+ORD-10215,2026-01-20,CUST-0171,30,Austin,Books,Machine Learning Basics,4,86.75,0,Debit Card,4,No,3.1
+ORD-10077,2026-05-25,CUST-0062,42,Chicago,Books,Machine Learning Basics,1,81.24,0,Debit Card,7,No,3.4
+ORD-10310,2026-05-23,CUST-0469,45,Chicago,Books,Data Science Guide,3,74.45,15,Apple Pay,7,true,3.7
+ORD-10262,2026-02-06,CUST-0117,56,Chicago,Clothing,Running Shoes,1,61.29,20,Apple Pay,4,No,4.1
+ORD-10184,2026-01-11,CUST-0386,26,Chicago,Electronics,Smart Watch,2,268.83,15,Apple Pay,3,N,5
+ORD-10133,2026-04-02,CUST-0597,48,SEATTLE,Electronics,Smart Watch,1,142.22,0,Cash on Delivery,5,No,3.5
+ORD-10383,2026-04-08,CUST-0512,34,Austin,Electronics,Bluetooth Speaker,1,39.23,0,Apple Pay,1,N,3.9
+ORD-10064,2026-04-24,CUST-0166,70,Phoenix,Home,Air Purifier,1,247.00,15,Debit Card,7,false,3.9
+ORD-10586,2026-01-29,CUST-0230,63,,clothing,Running Shoes,2,108.19,5,Credit Card,7,No,4.6
+ORD-10451,2026-03-30,CUST-0182,24,Seattle,Electronics,Smart Watch,2,319.58,0,PayPal,5,No,4.0
+ORD-10540,2026-01-28,CUST-0334,37,Denver,Clothing,Winter Jacket,2,115.25,5,Cash on Delivery,6,N,3.5
+ORD-10356,2026-05-01,CUST-0440,58,Seattle,Clothing,Running Shoes,2,177.71,25,Apple Pay,6,N,4.0
+ORD-10056,2026-01-02,CUST-0447,44,Phoenix,Home,Desk Lamp,1,94.90,15,Credit Card,5,No,3.9
+ORD-10900,2026-02-08,CUST-0037,46,NEW YORK,Books,Productivity Journal,2,34.64,20,Debit Card,6,No,4.0
+ORD-10324,2026-02-09,CUST-0156,43,Chicago,Books,Python Handbook,2,45.73,0,Cash on Delivery,2,N,3.5
+ORD-10097,2026-05-03,CUST-0316,37,Phoenix,Books,Data Science Guide,1,89.42,0,PayPal,5,FALSE,3.7
+ORD-10829,2026-05-23,CUST-0157,45,Denver,Home,Air Purifier,2,221.75,0,Debit Card,7,N,4.6
+ORD-10509,2026-05-13,CUST-0319,39,Denver,Books,Machine Learning Basics,1,69.88,5,PayPal,4,No,3.8
+ORD-10935,2026-04-22,CUST-0493,,New York,Electronics,Bluetooth Speaker,2,156.96,0,Credit Card,4,N,5
+ORD-10988,03/23/2026,CUST-0047,50,Chicago,Electronics,Smart Watch,1,148.59,0,Debit Card,5,N,3.6
+ORD-10651,2026-06-22,CUST-0609,56,Denver,Clothing,Winter Jacket,1,92.59,5,Debit Card,6,FALSE,3.3
+ORD-10744,02/04/2026,CUST-0132,28,Miami,Fitness,Dumbbell Set,1,92.01,0,Cash on Delivery,2,FALSE,3.2
+ORD-10696,2026-02-01,CUST-0336,33,Seattle,home,Coffee Maker,1,162.10,0,Apple Pay,4,false,3.7
+ORD-10236,2026-05-07,CUST-0012,44,Phoenix,Fitness,Water Bottle,2,35.86,0,Debit Card,6,N,4.0
+ORD-10452,2026-06-23,CUST-0103,39,Phoenix,Clothing,Winter Jacket,2,80.65,0,PayPal,2,No,5
+ORD-10070,2026-03-15,CUST-0435,47,Boston,Books,Data Science Guide,1,81.85,20,Credit Card,5,No,4.5
+ORD-10005,2026-05-11,CUST-0657,29,,Clothing,Winter Jacket,1,207.48,20,PayPal,5,FALSE,4.3
+ORD-10698,2026-04-17,CUST-0407,31,Chicago,Clothing,Running Shoes,3,164.87,10,Cash on Delivery,2,N,3.7
+ORD-10204,2026-05-02,CUST-0553,60,Austin,Clothing,Cotton T-Shirt,1,44.61,25,Debit Card,6,false,5
+ORD-10384,2026-02-07,CUST-0157,51,New York,Electronics,Bluetooth Speaker,2,157.88,15,Debit Card,6,TRUE,3.0
+ORD-10073,2026-03-05,CUST-0090,41,Seattle,Home,Storage Box,4,12.96,0,PayPal,1,false,4.1
+ORD-10028,2026-03-24,CUST-0570,52,Boston,Clothing,Cotton T-Shirt,3,43.24,0,Credit Card,1,FALSE,4.3
+ORD-10374,2026-03-07,CUST-0513,42,Boston,Home,Air Purifier,1,210.45,10,Cash on Delivery,3,FALSE,4.4
+ORD-10517,2026-04-13,CUST-0662,51,Chicago,Home,Air Purifier,2,277.58,15,Debit Card,4,No,3.2
+ORD-10375,05/31/2026,CUST-0538,40,AUSTIN,Fitness,Water Bottle,1,23.11,20,Apple Pay,4,false,3.7
+ORD-10065,2026-03-06,CUST-0425,42,Austin,Books,Data Science Guide,1,63.84,0,Credit Card,7,No,3.3
+ORD-10819,2026-06-26,CUST-0066,41,Miami,Books,Productivity Journal,1,19.64,0,Apple Pay,2,false,4.5
+ORD-10362,2026-04-05,CUST-0257,41,Chicago,Clothing,Running Shoes,1,71.63,15,Credit Card,3,No,3.6
+ORD-10202,2026-03-22,CUST-0216,51,Miami,Electronics,Smart Watch,1,207.67,0,Debit Card,4,No,3.9
+ORD-10135,2026-03-12,CUST-0392,26,Chicago,Electronics,Smart Watch,1,367.52,0,PayPal,3,No,3.7
+ORD-10985,2026-05-25,CUST-0304,57,Phoenix,Clothing,Cotton T-Shirt,1,25.22,0,Credit Card,2,N,4.1
+ORD-10964,06/02/2026,CUST-0547,42,Austin,Fitness,Yoga Mat,1,48.55,0,Credit Card,7,false,2.0
+ORD-10924,2026-01-22,CUST-0168,,Boston,Fitness,Dumbbell Set,2,76.97,20,Credit Card,4,N,3.5
+ORD-10432,2026-05-14,CUST-0090,49,Austin,Home,Coffee Maker,4,116.09,20,Credit Card,8,No,3.0
+ORD-10776,2026-01-19,CUST-0559,34,Boston,Home,Air Purifier,3,163.26,0,Cash on Delivery,4,FALSE,4.1
+ORD-10158,2026-03-21,CUST-0169,29,Denver,Electronics,Bluetooth Speaker,1,92.70,10,Apple Pay,7,N,4.1
+ORD-10656,2026-06-07,CUST-0368,44,Austin,ELECTRONICS,Bluetooth Speaker,2,49.04,10,Cash on Delivery,5,false,2.5
+ORD-10885,2026-06-19,CUST-0533,40,Phoenix,Books,Productivity Journal,1,33.00,0,Debit Card,4,FALSE,4.6
+ORD-10460,2026-03-27,CUST-0007,34,Chicago,Clothing,Running Shoes,1,157.63,10,Apple Pay,2,FALSE,4.4
+ORD-10304,2026-04-01,CUST-0609,19,Austin,Fitness,Yoga Mat,1,62.48,5,Apple Pay,5,N,3.5
+ORD-10011,2026-02-09,CUST-0635,51,AUSTIN,Fitness,Water Bottle,1,17.88,0,Credit Card,4,No,3.8
+ORD-10459,2026-04-18,CUST-0057,20,Denver,Clothing,Running Shoes,1,75.87,20,PayPal,5,No,3.0
+ORD-10032,2026-01-22,CUST-0641,30,Boston,Electronics,Bluetooth Speaker,5,55.58,15,Debit Card,4,N,4.2
+ORD-10434,2026-02-27,CUST-0344,,Seattle,Electronics,Bluetooth Speaker,1,76.47,10,Debit Card,4,FALSE,5
+ORD-10555,03/26/2026,CUST-0015,47,Miami,Electronics,Bluetooth Speaker,2,103.70,10,Debit Card,1,N,4.0
+ORD-10318,2026-06-28,CUST-0483,28,Seattle,Electronics,Wireless Headphones,4,225.03,0,Credit Card,1,false,3.8
+ORD-10143,2026-04-15,CUST-0654,53,Phoenix,Electronics,Smart Watch,2,323.95,10,PayPal,4,N,4.6
+ORD-10861,06/13/2026,CUST-0292,37,Austin,Books,Productivity Journal,1,33.86,5,Debit Card,3,No,5
+ORD-10431,2026-01-10,CUST-0421,21,Chicago,Fitness,Yoga Mat,1,77.72,5,PayPal,3,false,4.0
+ORD-10831,2026-03-04,CUST-0669,42,Boston,Fitness,Water Bottle,2,29.16,10,Cash on Delivery,5,No,3.5
+ORD-10106,06/02/2026,CUST-0307,42,Seattle,Electronics,Wireless Headphones,1,134.15,5,Apple Pay,6,false,3.6
+ORD-10419,01/04/2026,CUST-0516,35,,Electronics,Wireless Headphones,1,217.33,0,Debit Card,5,N,5
+ORD-10832,06/18/2026,CUST-0179,38, Boston ,Home,Desk Lamp,1,82.11,0,Credit Card,5,No,3.3
+ORD-10241,2026-03-27,CUST-0212,29,Miami,Fitness,Yoga Mat,1,20.81,5,Cash on Delivery,3,No,3.6
+ORD-10013,2026-03-14,CUST-0352,61,Denver,Clothing,Cotton T-Shirt,1,43.35,10,Debit Card,1,N,2.8
+ORD-10390,2026-05-23,CUST-0255,34,Denver,Fitness,Yoga Mat,1,37.17,0,PayPal,4,No,
+ORD-10418,2026-03-04,CUST-0375,32,Chicago,Electronics,Laptop Stand,1,39.37,10,Debit Card,4,N,3.9
+ORD-10717,2026-05-13,CUST-0108,58,Austin,Electronics,Laptop Stand,2,34.38,15,PayPal,4,false,4.1
+ORD-10323,2026-06-30,CUST-0519,42,New York,Fitness,Yoga Mat,1,75.72,15,Apple Pay,7,false,
+ORD-10054,2026-06-05,CUST-0350,29,miami,Fitness,Yoga Mat,3,68.60,0,Debit Card,3,false,3.9
+ORD-10507,2026-05-09,CUST-0040,35,Chicago,Clothing,Cotton T-Shirt,3,35.63,0,PayPal,4,Yes,4.2
+ORD-10632,2026-01-17,CUST-0396,41,Denver,Fitness,Water Bottle,1,31.02,15,Cash on Delivery,2,false,4.8
+ORD-10506,2026-01-07,CUST-0337,46,,Fitness,Resistance Bands,3,$39.94,15,Credit Card,3,FALSE,3.2
+ORD-10127,2026-01-31,CUST-0234,34,Phoenix,Books,Machine Learning Basics,2,33.67,15,Cash on Delivery,4,No,4.3
+ORD-10153,2026-06-13,CUST-0429,30,Chicago,Home,Storage Box,1,22.24,10,Apple Pay,7,FALSE,3.5
+ORD-10380,2026-06-18,CUST-0494,45,Chicago,Clothing,Backpack,3,120.09,10,Cash on Delivery,1,No,4.4
+ORD-10703,2026-01-14,CUST-0413,54,,Fitness,Yoga Mat,1,40.60,10,Cash on Delivery,8,N,3.9
+ORD-10814,2026-05-26,CUST-0240,39,Boston,Home,Air Purifier,1,271.41,25,Apple Pay,4,false,4.3
+ORD-10612,2026-05-21,CUST-0273,39,New York,Fitness,Water Bottle,1,17.40,0,Cash on Delivery,5,FALSE,3.3
+ORD-10172,2026-06-27,CUST-0603,,Chicago,Books,Machine Learning Basics,2,84.81,5,Cash on Delivery,8,FALSE,4.4
+ORD-10888,2026-05-18,CUST-0383,21,Austin,Fitness,Water Bottle,1,37.52,0,Credit Card,4,Y,3.9
+ORD-10161,2026-05-21,CUST-0271,57,Phoenix,Electronics,Wireless Headphones,1,114.31,25,Apple Pay,4,FALSE,4.1
+ORD-10416,2026-02-07,CUST-0546,50,Boston,Fitness,Dumbbell Set,1,198.22,0,Cash on Delivery,5,false,3.6
+ORD-10408,2026-02-22,CUST-0299,24,Phoenix,Home,Storage Box,1,17.92,0,Credit Card,5,N,4.9
+ORD-10339,2026-03-11,CUST-0665,32,Chicago,Fitness,Water Bottle,1,38.54,0,Credit Card,,Yes,
+ORD-10781,2026-05-28,CUST-0396,39,New York,Clothing,Running Shoes,1,84.45,0,Credit Card,5,false,4.1
+ORD-10290,2026-02-13,CUST-0683,38,Boston,Home,Desk Lamp,1,97.14,0,Cash on Delivery,6,false,4.3
+ORD-10866,2026-01-01,CUST-0542,47,Austin,Home,Desk Lamp,4,38.24,10,Apple Pay,4,No,4.2
+ORD-10860,2026-05-16,CUST-0534,45,Chicago,Electronics,Wireless Headphones,1,173.57,0,PayPal,5,FALSE,3.8
+ORD-10908,2026-05-27,CUST-0121,36,Austin,Electronics,Laptop Stand,2,73.90,25,Debit Card,6,N,4.3
+ORD-10291,2026-05-11,CUST-0677,42,Chicago,Clothing,Backpack,1,107.19,0,Cash on Delivery,4,No,4.9
+ORD-10217,2026-01-01,CUST-0472,,Miami,Home,Coffee Maker,2,226.10,10,PayPal,1,No,4.0
+ORD-10543,2026-03-05,CUST-0576,20,New York,Fitness,Water Bottle,1,28.38,0,Credit Card,6,N,4.5
+ORD-10359,2026-03-16,CUST-0163,33,New York,Electronics,Smart Watch,2,147.89,0,Cash on Delivery,3,false,4.1
+ORD-10645,2026-04-07,CUST-0171,35,Phoenix,Books,Python Handbook,1,43.36,5,Cash on Delivery,1,false,4.3
+ORD-10357,05/23/2026,CUST-0158,32,Seattle,Electronics,Laptop Stand,1,33.89,20,PayPal,3,N,5
+ORD-10399,2026-04-02,CUST-0482,37,Boston,Clothing,Running Shoes,1,114.24,0,Apple Pay,6,N,4.3
+ORD-10610,2026-02-05,CUST-0213,18,Miami,Electronics,Wireless Headphones,1,167.87,25,Apple Pay,3,No,4.2
+ORD-10562,2026-04-20,CUST-0432,30,New York,Electronics,Laptop Stand,1,81.08,10,Credit Card,3,false,4.1
+ORD-10736,2026-03-02,CUST-0403,62,Seattle,Electronics,Bluetooth Speaker,1,59.14,20,PayPal,4,N,2.8
+ORD-10124,2026-05-07,CUST-0018,37,Miami,Fitness,Resistance Bands,1,18.44,10,Cash on Delivery,3,No,4.2
+ORD-10575,2026-01-06,CUST-0549,40,Miami,Books,Machine Learning Basics,3,35.47,5,Debit Card,4,Y,
+ORD-10646,2026-01-10,CUST-0665,31,Boston,Clothing,Winter Jacket,1,180.97,0,PayPal,1,N,
+ORD-10017,2026-03-13,CUST-0261,45,Denver,Electronics,Wireless Headphones,1,165.60,10,Credit Card,5,Y,2.8
+ORD-10998,02/05/2026,CUST-0009,,Phoenix,electronics,Wireless Headphones,2,91.52,5,PayPal,3,true,2.4
+ORD-10128,2026-03-04,CUST-0184,38,Boston,Electronics,Wireless Headphones,1,140.88,20,Debit Card,4,No,4.2
+ORD-10093,2026-06-17,CUST-0033,49,Denver,Electronics,Smart Watch,3,161.03,30,Apple Pay,3,No,4.4
+ORD-10527,2026-04-13,CUST-0410,26,Miami,Electronics,Smart Watch,1,224.05,0,PayPal,5,N,3.6
+ORD-10231,2026-04-11,CUST-0388,30,Austin,Electronics,Smart Watch,1,250.74,0,Cash on Delivery,2,N,3.6
+ORD-10338,2026-03-31,CUST-0699,51,New York,Clothing,Backpack,2,55.00,15,PayPal,3,FALSE,4.6
+ORD-10948,2026-02-27,CUST-0356,59,Seattle,Home,Desk Lamp,3,67.57,15,Cash on Delivery,4,No,3.7
+ORD-11000,2026-03-01,CUST-0646,43,Boston,Home,Storage Box,3,33.26,15,Cash on Delivery,3,FALSE,5
+ORD-10711,2026-02-11,CUST-0270,43,Chicago,Fitness,Water Bottle,1,37.46,20,Credit Card,4,No,2.8
+ORD-10289,2026-06-25,CUST-0147,59,Phoenix,Home,Storage Box,4,28.43,5,Apple Pay,,No,5
+ORD-10620,2026-03-27,CUST-0211,18,Miami,Electronics,Smart Watch,3,303.28,5,Apple Pay,5,N,3.3
+ORD-10986,2026-01-15,CUST-0665,23,Boston,Home,Air Purifier,1,138.04,15,PayPal,2,Yes,5
+ORD-10571,2026-01-27,CUST-0489,52,Chicago,BOOKS,Machine Learning Basics,2,66.43,10,Debit Card,4,FALSE,3.0
+ORD-10766,2026-03-21,CUST-0370,44,Denver,Fitness,Water Bottle,3,22.29,0,Debit Card,4,false,4.6
+ORD-10293,2026-06-30,CUST-0329,23,Phoenix,Fitness,Dumbbell Set,1,113.60,0,Credit Card,2,FALSE,5
+ORD-10327,2026-06-28,CUST-0248,27,Austin,Books,Productivity Journal,1,$31.05,10,PayPal,5,FALSE,2.4
+ORD-10045,2026-02-03,CUST-0145,53,Denver,Electronics,Bluetooth Speaker,1,80.32,10,Debit Card,5,No,4.3
+ORD-10141,2026-06-27,CUST-0076,63,Phoenix,Electronics,Smart Watch,1,198.30,0,Credit Card,6,false,3.9
+ORD-10975,02/21/2026,CUST-0542,36,Chicago,Electronics,Wireless Headphones,3,210.70,0,Debit Card,6,N,4.2
